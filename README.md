@@ -22,7 +22,7 @@ so the book stays buildable from one repo.
 | `config-builder/` | Config Builder GUI, English and German |
 | `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
 | `videos/` | Short feature clips (15–40 s MP4 with sound, poster PNG next to each): Gun Game, trip mine, Hide 'n Seek hider cam, menus, chat, plus the trailer, the music trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos; own `INDEX.md`, see "Videos" below |
-| `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/media/> (EN) and [`/de/`](https://vanguardmod.github.io/media/de/) (DE): music trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos with an HD / mobile switch, and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies the MP4/PNG files from `videos/` in at build time. No external requests, cookies or trackers |
+| `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/vanguard-media/> (EN) and [`/de/`](https://vanguardmod.github.io/vanguard-media/de/) (DE): music trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos with an HD / mobile switch, and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies the MP4/PNG files from `videos/` in at build time. No external requests, cookies or trackers |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
 | `youtube/` | YouTube upload package (English only): paste-ready titles, descriptions with chapters and tags per video, thumbnails (1280x720), channel banner and avatar, channel texts and the owner's upload checklist; own [`README.md`](youtube/README.md). Images made by `tools/video/youtube_art.py` |
 | `tools/` | Asset guide for model, texture and sound makers, plus our check scripts `md3check.py`, `tgacheck.py`, `wavcheck.py` (MIT); see below. `tools/video/`: the video pipeline that makes the clips in `videos/` (MIT) |
@@ -58,8 +58,8 @@ so the book stays buildable from one repo.
 Short feature clips and a trailer with game sound (mod v0.19.0, oasis,
 bots). Details and recipes: [`videos/INDEX.md`](videos/INDEX.md).
 
-**Watch in the browser (also on phones):** <https://vanguardmod.github.io/media/>
-(English) · <https://vanguardmod.github.io/media/de/> (Deutsch). GitHub's own
+**Watch in the browser (also on phones):** <https://vanguardmod.github.io/vanguard-media/>
+(English) · <https://vanguardmod.github.io/vanguard-media/de/> (Deutsch). GitHub's own
 file page does not play an MP4 on a phone, so the project READMEs link this
 player instead (GitHub Pages, built from `site/`). Phones get the 720p
 music trailer (`trailer-music{,-de}-720p.mp4`) by default, desktops the 1080p
@@ -79,7 +79,7 @@ file; an HD / mobile switch under the player changes it.
 | Menus: server hub, browser favourites, join, ESC menu, VOTE, SERVER INFO | [menus-walkthrough.mp4](videos/menus-walkthrough.mp4) (20.3 s) | [menus-walkthrough-de.mp4](videos/menus-walkthrough-de.mp4) (22.9 s, without VOTE) |
 | Chat: all / team / fireteam, typing bar, looks A / B / C | [chat-styles.mp4](videos/chat-styles.mp4) (36.3 s) | [chat-styles-de.mp4](videos/chat-styles-de.mp4) (38.6 s) |
 
-[![Music trailer](videos/trailer-music.png)](https://vanguardmod.github.io/media/)
+[![Music trailer](videos/trailer-music.png)](https://vanguardmod.github.io/vanguard-media/)
 (file on GitHub: [trailer-music.mp4](videos/trailer-music.mp4))
 
 The pipeline (test rig, frame-exact demo render, live capture, ffmpeg
@@ -90,7 +90,7 @@ Musik-Trailer im Takt der Musik (Musik: Anton Vlasov – Trap Epic, Pixabay; Mod
 v0.19.0) und ein Verstecken-Gameplay-Video (Hide 'n Seek, Musik: Elijah K – The
 Moment of Truth, Pixabay; Mod v0.19.1) und ein Zombie-Gameplay-Video (Musik: Alex Morgan – Gaming Stream (Arcade Session), Pixabay; Mod v0.20.0) und ein Gun-Game-Gameplay-Video (Musik: ikoliks_aj – Gaming Music, Pixabay; Mod v0.20.1) und ein One-in-the-Chamber-Gameplay-Video (Musik: lnplusmusic – Phonk, Pixabay; Mod v0.22.0, mit deutschem Spiel-HUD), jeweils englisch und deutsch (das deutsche Menü-Video ohne die
 Abstimmungsseite). Wie sie entstehen: [`tools/video/`](tools/video/README.md).
-Im Browser ansehen (auch auf dem Handy): <https://vanguardmod.github.io/media/de/>
+Im Browser ansehen (auch auf dem Handy): <https://vanguardmod.github.io/vanguard-media/de/>
 – Handys bekommen den Musik-Trailer in 720p, Desktops in 1080p (umschaltbar).
 
 ## Making assets (models, textures, sounds)
@@ -133,7 +133,7 @@ assets; the guide only links to the official sources.
 | [vanguardmod/vanguard-manual](https://github.com/vanguardmod/vanguard-manual) | The manual, English and German (AsciiDoc → PDF/HTML). Releases: <https://github.com/vanguardmod/vanguard-manual/releases> |
 | [vanguardmod/vanguard-tools](https://github.com/vanguardmod/vanguard-tools) | Tools for server operators: the config builder (GUI + CLI for `server.cfg`), the updater `vanguard-update`, the stats-shipper (finished matches to vanguardmod.com) and the configuration of the official servers |
 | [vanguardmod/vanguard-egg](https://github.com/vanguardmod/vanguard-egg) | Pterodactyl egg and Docker image (`ghcr.io/vanguardmod/gameserver`) for VanguardMod game servers. MIT |
-| [vanguardmod/vanguard-media](https://github.com/vanguardmod/vanguard-media) | Screenshots and GIFs used by the manual, the website and these READMEs, the videos (trailer, gameplay videos and feature clips; player: <https://vanguardmod.github.io/media/>), plus the asset guide and check scripts for model, texture and sound makers (this repository). All rights reserved (check scripts: MIT) |
+| [vanguardmod/vanguard-media](https://github.com/vanguardmod/vanguard-media) | Screenshots and GIFs used by the manual, the website and these READMEs, the videos (trailer, gameplay videos and feature clips; player: <https://vanguardmod.github.io/vanguard-media/>), plus the asset guide and check scripts for model, texture and sound makers (this repository). All rights reserved (check scripts: MIT) |
 | [vanguardmod.com](https://vanguardmod.com) | Website. Downloads, online manual, public server list and WolfGuard ban list are being rolled out (the live site still shows "coming soon") |
 
 ## Copyright

@@ -4,7 +4,7 @@
 # GitHub does not play an MP4 there (it only offers the download). Pages
 # serves the same file as video/mp4 with HTTP Range support, so a plain
 # HTML5 <video> in site/index.html (EN) and site/de/index.html (DE) plays it
-# everywhere. URL: https://vanguardmod.github.io/media/
+# everywhere. URL: https://vanguardmod.github.io/vanguard-media/
 #
 # What gets published: ONLY the two pages plus the MP4/PNG files of
 # videos/. Screenshots, GIFs, tools and Markdown stay off the site. The

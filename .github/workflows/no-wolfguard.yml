@@ -2,17 +2,17 @@
 # Leak-guard (MARKETING VARIANT) — no WolfGuard *internals* in this repo
 # ============================================================================
 # WHY THIS EXISTS (owner decision 2026-12-10):
-#   This repository is the PUBLIC media library (screenshots, GIFs and
-#   videos for the manual, website and READMEs) — it is user-facing
-#   marketing material, not code. The owner's rule here differs from the
-#   strict rule used in the code repos:
+#   This repository is PUBLIC user-facing material (the manual / media) — not
+#   anti-cheat code. The owner's rule here differs from the strict rule used
+#   in the code repos:
 #
 #     * The NAME "WolfGuard" is a BRAND and MAY appear here, exactly the way
 #       VAC, EAC or BattlEye are named in public text. So this guard does
 #       NOT forbid the bare word "wolfguard"/"WolfGuard".
 #     * But NO implementation or internal-architecture detail may leak: not
-#       the technical identifier prefix (the `wg_` cvars/identifiers), and
-#       not the architecture keywords that describe how the anti-cheat works
+#       the technical identifier prefix (the `wg_` cvars/identifiers), not
+#       the "WG" abbreviation used as an internal subsystem label, and not
+#       the architecture keywords that describe how the anti-cheat works
 #       internally. A reader of this repo should learn only that VanguardMod
 #       has an anti-cheat called WolfGuard with a signed, transparent global
 #       ban list — never how it works inside.
@@ -22,11 +22,11 @@
 #   marketing variant into a code repo, and do not copy the strict one here.
 #
 # WHAT IT DOES:
-#   Scans the whole checked-out repository tree (every tracked file) for a
-#   case-insensitive match of the forbidden terms below and fails the job on
-#   any hit. Running on `push` AND `pull_request` means it guards both the
-#   branch tree and anything a PR would merge in: a PR that adds a trace is
-#   caught because the trace is present in the tree at the PR ref.
+#   Scans the whole checked-out repository tree (every tracked file) for the
+#   forbidden terms below and fails the job on any hit. Running on `push`
+#   AND `pull_request` means it guards both the branch tree and anything a
+#   PR would merge in: a PR that adds a trace is caught because the trace is
+#   present in the tree at the PR ref.
 # ============================================================================
 
 name: no-wolfguard
@@ -76,6 +76,13 @@ jobs:
           #     "HTML detection").
           FORBIDDEN='\bwg_|\bagent bridge|\bjudging service|\bserver-side signals|\bmachine-learning detection|\bML detection|\bbackend link'
 
+          # - standalone "WG" (the WolfGuard abbreviation), checked
+          #   case-SENSITIVELY so it does not fire on lowercase identifiers
+          #   such as a Go `wg` wait group. The pattern excludes the PUBLIC
+          #   ban-id prefix "WG-XXXX" (a hyphen follows) — that user-facing id
+          #   is allowed — and wg_* identifiers (already covered above).
+          WGTOKEN='(^|[^A-Za-z0-9_])WG([^A-Za-z0-9_-]|$)'
+
           # --- Allowlist (neutral tokens that are NOT a WolfGuard internal) -
           # The PUBLIC global ban list keeps the neutral name vg_banlist*
           # (no wg_ prefix). It does not match FORBIDDEN today, but it is
@@ -87,12 +94,14 @@ jobs:
           # Scan tracked files only (fast; skips .git and build artifacts).
           # Exclude THIS workflow file: it necessarily spells out the search
           # terms above (and the brand name) and would otherwise flag itself.
-          matches="$(git grep -nI --no-color -iE "$FORBIDDEN" \
-            -- . ':(exclude).github/workflows/no-wolfguard.yml' || true)"
+          EXCL=':(exclude).github/workflows/no-wolfguard.yml'
+          matches="$(git grep -nI --no-color -iE "$FORBIDDEN" -- . "$EXCL" || true)"
+          wgmatches="$(git grep -nI --no-color -E "$WGTOKEN" -- . "$EXCL" || true)"
 
-          # Keep only real violations: strip any allowlisted neutral token
-          # from each hit line, then re-test. A line that matched *only*
-          # because of an allowlisted token is not a violation.
+          # Keep only real violations: for the case-insensitive hits, strip
+          # any allowlisted neutral token from each hit line, then re-test. A
+          # line that matched *only* because of an allowlisted token is not a
+          # violation.
           violations=""
           if [ -n "$matches" ]; then
             while IFS= read -r line; do
@@ -103,9 +112,14 @@ jobs:
               fi
             done <<< "$matches"
           fi
+          # Standalone-WG hits already exclude the ban-id prefix in the
+          # pattern itself, so every such hit is a real violation.
+          if [ -n "$wgmatches" ]; then
+            violations="${violations}${wgmatches}"$'\n'
+          fi
 
           if [ -n "$violations" ]; then
-            echo "::error::WolfGuard *internals* found. This public marketing repo may name the WolfGuard brand, but not the wg_ identifiers or any internal-architecture detail (owner decision 2026-12-10). Remove or neutralize the lines below."
+            echo "::error::WolfGuard *internals* found. This public marketing repo may name the WolfGuard brand, but not the wg_ identifiers, the WG abbreviation, or any internal-architecture detail (owner decision 2026-12-10). Remove or neutralize the lines below."
             printf '%s\n' "$violations"
             exit 1
           fi

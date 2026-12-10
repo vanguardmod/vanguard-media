@@ -1,0 +1,113 @@
+# ============================================================================
+# Leak-guard (MARKETING VARIANT) — no WolfGuard *internals* in this repo
+# ============================================================================
+# WHY THIS EXISTS (owner decision 2026-12-10):
+#   This repository is the PUBLIC media library (screenshots, GIFs and
+#   videos for the manual, website and READMEs) — it is user-facing
+#   marketing material, not code. The owner's rule here differs from the
+#   strict rule used in the code repos:
+#
+#     * The NAME "WolfGuard" is a BRAND and MAY appear here, exactly the way
+#       VAC, EAC or BattlEye are named in public text. So this guard does
+#       NOT forbid the bare word "wolfguard"/"WolfGuard".
+#     * But NO implementation or internal-architecture detail may leak: not
+#       the technical identifier prefix (the `wg_` cvars/identifiers), and
+#       not the architecture keywords that describe how the anti-cheat works
+#       internally. A reader of this repo should learn only that VanguardMod
+#       has an anti-cheat called WolfGuard with a signed, transparent global
+#       ban list — never how it works inside.
+#
+#   The STRICT variant (which also forbids the bare name "WolfGuard") lives
+#   in the code repositories, e.g. vanguardmod/vanguard-tools. Do not copy this
+#   marketing variant into a code repo, and do not copy the strict one here.
+#
+# WHAT IT DOES:
+#   Scans the whole checked-out repository tree (every tracked file) for a
+#   case-insensitive match of the forbidden terms below and fails the job on
+#   any hit. Running on `push` AND `pull_request` means it guards both the
+#   branch tree and anything a PR would merge in: a PR that adds a trace is
+#   caught because the trace is present in the tree at the PR ref.
+# ============================================================================
+
+name: no-wolfguard
+
+# Guard every push and every pull request. No path filter on purpose: an
+# internal WolfGuard trace must not slip in via any file, anywhere.
+on:
+  push:
+  pull_request:
+
+# Read-only: the job only needs to read the code it checks out.
+permissions:
+  contents: read
+
+jobs:
+  leak-guard:
+    name: no WolfGuard internals
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Grep the tree for WolfGuard internals
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # --- Forbidden terms (case-insensitive, extended regex) ----------
+          # NOTE: the bare brand name "WolfGuard" is intentionally NOT here —
+          # it is allowed in this marketing repo (owner decision 2026-12-10).
+          #
+          # - "\bwg_"
+          #     The WolfGuard cvar / identifier prefix (wg_enroll,
+          #     wg_telemetry, …). The word boundary keeps it from matching an
+          #     unrelated token that merely ends in "wg_" (e.g. "swg_foo"); a
+          #     real wg_ identifier always starts at a word boundary. This is
+          #     the single most important tripwire: identifiers are code, and
+          #     code must never surface in the marketing profile.
+          #
+          # - architecture keywords
+          #     Phrases that describe how the anti-cheat works internally —
+          #     the open-mod/closed-service split, the signals/telemetry
+          #     feed, the ML angle, and the backend link. Word boundaries
+          #     (\b) keep each phrase from matching inside a larger,
+          #     unrelated word (e.g. "\bML detection" will not fire on
+          #     "HTML detection").
+          FORBIDDEN='\bwg_|\bagent bridge|\bjudging service|\bserver-side signals|\bmachine-learning detection|\bML detection|\bbackend link'
+
+          # --- Allowlist (neutral tokens that are NOT a WolfGuard internal) -
+          # The PUBLIC global ban list keeps the neutral name vg_banlist*
+          # (no wg_ prefix). It does not match FORBIDDEN today, but it is
+          # listed here so that, if the pattern is ever broadened, the
+          # neutral ban-list name stays allowed. Extend this list (|-joined)
+          # if a new neutral term is ever flagged by mistake.
+          ALLOW='vg_banlist'
+
+          # Scan tracked files only (fast; skips .git and build artifacts).
+          # Exclude THIS workflow file: it necessarily spells out the search
+          # terms above (and the brand name) and would otherwise flag itself.
+          matches="$(git grep -nI --no-color -iE "$FORBIDDEN" \
+            -- . ':(exclude).github/workflows/no-wolfguard.yml' || true)"
+
+          # Keep only real violations: strip any allowlisted neutral token
+          # from each hit line, then re-test. A line that matched *only*
+          # because of an allowlisted token is not a violation.
+          violations=""
+          if [ -n "$matches" ]; then
+            while IFS= read -r line; do
+              [ -n "$line" ] || continue
+              stripped="$(printf '%s' "$line" | sed -E "s/($ALLOW)//Ig")"
+              if printf '%s' "$stripped" | grep -qiE "$FORBIDDEN"; then
+                violations="${violations}${line}"$'\n'
+              fi
+            done <<< "$matches"
+          fi
+
+          if [ -n "$violations" ]; then
+            echo "::error::WolfGuard *internals* found. This public marketing repo may name the WolfGuard brand, but not the wg_ identifiers or any internal-architecture detail (owner decision 2026-12-10). Remove or neutralize the lines below."
+            printf '%s\n' "$violations"
+            exit 1
+          fi
+
+          echo "OK: no WolfGuard internals in the tree (the brand name is allowed here)."

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<!--
+  VanguardMod video player page (German / Deutsch). Published to GitHub Pages by
+  .github/workflows/pages.yml together with site/de/index.html and the
+  MP4/PNG files from videos/.
+
+  Why this page exists: the READMEs used to link the trailer's GitHub blob
+  page (github.com/.../blob/main/videos/trailer-music.mp4). On a phone GitHub
+  does not play an MP4 there, it only offers the download. GitHub Pages
+  serves the same file as video/mp4 with Range support, so a plain HTML5
+  <video> plays it in every mobile browser.
+
+  Rules for this page (owner decisions, keep them):
+  - no external CDN, font, script, tracker or cookie: everything is in this
+    one file and the videos/ folder next to it;
+  - colours = the website's brand tokens (website resources/css/app.css,
+    --color-vgm-*), fonts = system font stacks with the website's fonts
+    first (Space Grotesk / Inter are used only if installed locally);
+  - the videos themselves are NOT committed under site/: the workflow copies
+    them from videos/ at build time, so there is one copy of each binary.
+  - EN and DE pages are kept in step; change both. This page lives one
+    folder down (de/), so every local path starts with ../ and the videos
+    are the -de files (German captions / German game UI).
+-->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VanguardMod – Trailer &amp; Feature-Clips</title>
+<meta name="description" content="VanguardMod, eine Mod für ET: Legacy: Musik-Trailer, Gameplay-Videos zu Hide 'n Seek, Zombie, Gun Game und One in the Chamber und kurze Feature-Clips (Gun Game, Stolperdraht-Mine, Hide 'n Seek, Menüs, Chat).">
+<!-- No referrer to third parties: the page links out only to GitHub, Pixabay and vanguardmod.com. -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="VanguardMod – Trailer">
+<meta property="og:type" content="video.other">
+<meta property="og:image" content="https://vanguardmod.github.io/media/videos/trailer-music-de.png">
+<meta property="og:video" content="https://vanguardmod.github.io/media/videos/trailer-music-de-720p.mp4">
+<meta property="og:video:type" content="video/mp4">
+<link rel="alternate" hreflang="de" href="./">
+<link rel="alternate" hreflang="en" href="../">
+<style>
+  /* Brand tokens copied from the website (resources/css/app.css @theme).
+     accent = logo red for fills (light text on it), accent-text = the
+     AA-safe red for text/links on the near-black background. */
+  :root {
+    --bg: #0a0908;
+    --surface: #0e0c0a;
+    --border: #221f1c;
+    --border-strong: #2b2723;
+    --accent: #981C1C;
+    --accent-hover: #B71C1C;
+    --accent-text: #E5484D;
+    --accent-text-soft: #F28B82;
+    --text: #e8e3dc;
+    --muted: #8a847b;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    color: var(--text);
+    font: 16px/1.6 var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent-text); }
+  a:hover { color: var(--accent-text-soft); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+  header {
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
+  /* Text wordmark instead of the logo image: the media repo holds no logo
+     file, and an image from another origin would be an external request. */
+  .brand { font: 700 1.25rem/1 var(--font-display); letter-spacing: .02em; color: var(--text); text-decoration: none; }
+  .brand span { color: var(--accent-text); }
+  nav a { margin-left: 14px; font-size: .9rem; text-decoration: none; }
+  nav a[aria-current] { color: var(--text); font-weight: 600; }
+  h1, h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -.01em; }
+  h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin: 28px 0 6px; }
+  h2 { font-size: 1.35rem; margin: 40px 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 18px; }
+  video {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+    background: #000; border: 1px solid var(--border-strong); border-radius: 6px;
+  }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 10px 0 0; font-size: .9rem; color: var(--muted); }
+  /* The quality toggle: two buttons, the active one filled with the accent. */
+  .toggle { display: inline-flex; border: 1px solid var(--border-strong); border-radius: 6px; overflow: hidden; }
+  .toggle button {
+    font: inherit; font-size: .85rem; padding: 6px 12px; border: 0; cursor: pointer;
+    background: transparent; color: var(--text);
+  }
+  .toggle button[aria-pressed="true"] { background: var(--accent); }
+  .toggle button[aria-pressed="false"]:hover { background: var(--border); }
+  .credit { margin-top: 12px; font-size: .9rem; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .clip { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+  .clip h3 { font: 600 1rem/1.3 var(--font-display); margin: 10px 2px 4px; }
+  .clip p { margin: 0 2px; font-size: .88rem; color: var(--muted); }
+  footer { margin: 48px 0 0; border-top: 1px solid var(--border); padding: 20px 0 32px; font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="https://vanguardmod.com/"><span>V</span>anguardMod</a>
+    <nav aria-label="Sprache">
+      <a href="../" hreflang="en" lang="en">English</a>
+      <a href="./" aria-current="page" hreflang="de">Deutsch</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>VanguardMod – Trailer</h1>
+  <p class="lead">Eine Mod für ET: Legacy. Musik-Trailer im Takt der Musik (2:04.8, Bildmaterial Mod v0.19.0, deutsche Texte).</p>
+
+  <!--
+    Two sources, the browser takes the first one that matches:
+    phones and small screens get the 720p file (~25 MB instead of ~44 MB),
+    everything else the 1080p original. The media attribute on <source> is
+    honoured by Safari, Chrome and Firefox; a browser that ignores it simply
+    takes the 720p file, which still plays everywhere. The HD / mobile
+    buttons below swap the file by hand (small script at the end).
+    playsinline: iOS would otherwise force fullscreen on play.
+    preload="metadata": only the first bytes until the user presses play.
+  -->
+  <video id="trailer" controls playsinline preload="metadata" poster="../videos/trailer-music-de.png"
+         data-sd="../videos/trailer-music-de-720p.mp4" data-hd="../videos/trailer-music-de.mp4">
+    <source src="../videos/trailer-music-de-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../videos/trailer-music-de.mp4" type="video/mp4">
+    Dein Browser kann dieses Video nicht abspielen. <a href="../videos/trailer-music-de.mp4">MP4 herunterladen</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Qualität" data-for="trailer">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobil 720p</button>
+    </span>
+    <a href="../videos/trailer-music-de.mp4" download>1080p herunterladen</a>
+    <a href="../videos/trailer-music-de-720p.mp4" download>720p herunterladen</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/trailer-music-de.mp4">Datei auf GitHub</a>
+  </div>
+  <p class="credit">
+    Musik: „Trap Epic“ von Anton Vlasov
+    (<a href="https://pixabay.com/music/trap-trap-epic-15586/">Pixabay</a>), genutzt unter der
+    <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#music-trailer">videos/INDEX.md</a>.
+  </p>
+
+
+  <h2 id="hide-n-seek">Verstecken (Hide 'n Seek) im Spiel</h2>
+  <p class="lead">Der Spielmodus in einem Musikstück (1:32.7, Bildmaterial Mod v0.19.1, Bots auf oasis und adlernest_hns, deutsche Texte):
+    die Versteckten bekommen einen Vorsprung, die Sucher warten blind, dann die Jagd; Versteck-Kamera, Sichtbarkeit, Rundenbanner.</p>
+  <!-- Same two-file player as the trailer above (720p on small screens,
+       1080p elsewhere, toggle below); preload="none": the trailer is the
+       page's main video, this one loads only when started. -->
+  <video id="hns" controls playsinline preload="none" poster="../videos/hns-gameplay-de.png"
+         data-sd="../videos/hns-gameplay-de-720p.mp4" data-hd="../videos/hns-gameplay-de.mp4">
+    <source src="../videos/hns-gameplay-de-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../videos/hns-gameplay-de.mp4" type="video/mp4">
+    Dein Browser kann dieses Video nicht abspielen. <a href="../videos/hns-gameplay-de.mp4">MP4 herunterladen</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Qualität" data-for="hns">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobil 720p</button>
+    </span>
+    <a href="../videos/hns-gameplay-de.mp4" download>1080p herunterladen</a>
+    <a href="../videos/hns-gameplay-de-720p.mp4" download>720p herunterladen</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/hns-gameplay-de.mp4">Datei auf GitHub</a>
+  </div>
+  <p class="credit">
+    Musik: „The Moment of Truth“ von Elijah K
+    (<a href="https://pixabay.com/music/trap-the-moment-of-truth-hard-trap-beat-x27long-versionx27-639055/">Pixabay</a>), genutzt unter der
+    <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#hide-n-seek-gameplay-video">videos/INDEX.md</a>.
+  </p>
+
+  <h2 id="zombie">Zombie im Spiel</h2>
+  <p class="lead">Der Spielmodus Zombie in einem Musikstück (2:07.1, Bildmaterial Mod v0.20.0, Bots auf oasis, goldrush und radar, deutsche Texte):
+    der Countdown, Patient Null, grüne Zombies nur mit Klauen, Infektionen, die Menschen wehren sich, die Meldung LETZTER MENSCH und beide Rundenbanner.</p>
+  <!-- Same two-file player as the trailer and the Hide 'n Seek video
+       (720p on small screens, 1080p elsewhere, toggle below; the shared
+       toggle script finds it through data-for="zombie-video"). preload="none":
+       it loads only when started. Added 2026-12-08. -->
+  <video id="zombie-video" controls playsinline preload="none" poster="../videos/zombie-gameplay-de.png"
+         data-sd="../videos/zombie-gameplay-de-720p.mp4" data-hd="../videos/zombie-gameplay-de.mp4">
+    <source src="../videos/zombie-gameplay-de-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../videos/zombie-gameplay-de.mp4" type="video/mp4">
+    Dein Browser kann dieses Video nicht abspielen. <a href="../videos/zombie-gameplay-de.mp4">MP4 herunterladen</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Qualität" data-for="zombie-video">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobil 720p</button>
+    </span>
+    <a href="../videos/zombie-gameplay-de.mp4" download>1080p herunterladen</a>
+    <a href="../videos/zombie-gameplay-de-720p.mp4" download>720p herunterladen</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/zombie-gameplay-de.mp4">Datei auf GitHub</a>
+  </div>
+  <!-- Track page link supplied by the owner on 2026-12-08. -->
+  <p class="credit">
+    Musik: „Gaming Stream (Arcade Session)“ von Alex Morgan
+    (<a href="https://pixabay.com/music/synthwave-gaming-stream-arcade-session-578484/">Pixabay</a>), genutzt unter der
+    <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#zombie-gameplay-video">videos/INDEX.md</a>.
+  </p>
+  <h2 id="gungame">Gun Game im Spiel</h2>
+  <p class="lead">Der Spielmodus Gun Game in einem Musikstück (2:20.4, Bildmaterial Mod v0.20.1, Bots auf oasis, goldrush und fueldump, deutsche Texte):
+    ein Kill, nächste Waffe - die Waffenleiter Stufe für Stufe, Doppel-Kills, das Messer auf der letzten Stufe und das Rundenbanner.</p>
+  <!-- Same two-file player as the other gameplay videos (720p on small
+       screens, 1080p elsewhere, toggle below; the shared toggle script
+       finds it through data-for="gungame-video"). preload="none": it loads
+       only when started. Added 2026-12-08. -->
+  <video id="gungame-video" controls playsinline preload="none" poster="../videos/gungame-gameplay-de.png"
+         data-sd="../videos/gungame-gameplay-de-720p.mp4" data-hd="../videos/gungame-gameplay-de.mp4">
+    <source src="../videos/gungame-gameplay-de-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../videos/gungame-gameplay-de.mp4" type="video/mp4">
+    Dein Browser kann dieses Video nicht abspielen. <a href="../videos/gungame-gameplay-de.mp4">MP4 herunterladen</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Qualität" data-for="gungame-video">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobil 720p</button>
+    </span>
+    <a href="../videos/gungame-gameplay-de.mp4" download>1080p herunterladen</a>
+    <a href="../videos/gungame-gameplay-de-720p.mp4" download>720p herunterladen</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/gungame-gameplay-de.mp4">Datei auf GitHub</a>
+  </div>
+  <p class="credit">
+    Musik: „Gaming Music“ von ikoliks_aj
+    (<a href="https://pixabay.com/music/video-games-gaming-gaming-music-614619/">Pixabay</a>), genutzt unter der
+    <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#gun-game-gameplay-video">videos/INDEX.md</a>.
+  </p>
+  <h2 id="oitc">One in the Chamber im Spiel</h2>
+  <p class="lead">Der Spielmodus One in the Chamber in einem Musikstück (2:01.4, Bildmaterial Mod v0.22.0, Bots auf oasis und goldrush, deutsche Texte und deutsche Spielanzeige):
+    ein Messer und eine Pistole mit einer Kugel, ein Pistolentreffer tötet, jeder Abschuss gibt die Kugel zurück, drei Leben, das Hurry-up und das Rundenbanner.</p>
+  <!-- Same two-file player as the other gameplay videos (720p on small
+       screens, 1080p elsewhere, toggle below; the shared toggle script
+       finds it through data-for="oitc-video" - not "oitc", that is the
+       section anchor, see the note at the script). preload="none": it
+       loads only when started. Added 2026-12-09. -->
+  <video id="oitc-video" controls playsinline preload="none" poster="../videos/oitc-gameplay-de.png"
+         data-sd="../videos/oitc-gameplay-de-720p.mp4" data-hd="../videos/oitc-gameplay-de.mp4">
+    <source src="../videos/oitc-gameplay-de-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="../videos/oitc-gameplay-de.mp4" type="video/mp4">
+    Dein Browser kann dieses Video nicht abspielen. <a href="../videos/oitc-gameplay-de.mp4">MP4 herunterladen</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Qualität" data-for="oitc-video">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobil 720p</button>
+    </span>
+    <a href="../videos/oitc-gameplay-de.mp4" download>1080p herunterladen</a>
+    <a href="../videos/oitc-gameplay-de-720p.mp4" download>720p herunterladen</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/oitc-gameplay-de.mp4">Datei auf GitHub</a>
+  </div>
+  <p class="credit">
+    Musik: „Phonk“ von lnplusmusic
+    (<a href="https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/">Pixabay</a>), genutzt unter der
+    <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#one-in-the-chamber-gameplay-video">videos/INDEX.md</a>.
+  </p>
+  <h2 id="feature-clips">Feature-Clips</h2>
+  <p class="lead">Kurze Clips mit Spielsound, aufgenommen mit Mod v0.19.0 auf oasis mit Bots, deutsche Oberfläche.
+    Englische Fassung: <a href="../" hreflang="en" lang="en">English</a>.</p>
+  <!-- preload="none": nothing is fetched until a clip is started, so the
+       page stays light on mobile data; only the posters load. -->
+  <div class="grid">
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/trailer-de.png" src="../videos/trailer-de.mp4"></video>
+      <h3>Trailer mit Spielsound <small>(80,6 s)</small></h3>
+      <p>Server-Hub, Gun Game, Stolperdraht-Mine, Hide 'n Seek, Chat. <a href="../videos/trailer-de.mp4" download>Herunterladen</a></p>
+    </div>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/fun-modes-gun-game-de.png" src="../videos/fun-modes-gun-game-de.mp4"></video>
+      <h3>Gun Game <small>(25,6 s)</small></h3>
+      <p>Stufen-HUD, vier Kills die Leiter hinauf, LAST STEP, Rundenbanner. <a href="../videos/fun-modes-gun-game-de.mp4" download>Herunterladen</a></p>
+    </div>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/fun-modes-trip-mine-de.png" src="../videos/fun-modes-trip-mine-de.mp4"></video>
+      <h3>Stolperdraht-Mine <small>(15,1 s)</small></h3>
+      <p>Ein Pionier legt sie, macht sie mit der Zange scharf, ein Bot läuft in den Draht. <a href="../videos/fun-modes-trip-mine-de.mp4" download>Herunterladen</a></p>
+    </div>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/fun-modes-hns-hidecam-de.png" src="../videos/fun-modes-hns-hidecam-de.mp4"></video>
+      <h3>Hide 'n Seek: Versteck-Kamera <small>(20,8 s)</small></h3>
+      <p>Versteckphase, Versteck-Kamera mit F5, Sichtbarkeitsanzeige. <a href="../videos/fun-modes-hns-hidecam-de.mp4" download>Herunterladen</a></p>
+    </div>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/menus-walkthrough-de.png" src="../videos/menus-walkthrough-de.mp4"></video>
+      <h3>Menüs <small>(22,9 s)</small></h3>
+      <p>Server-Hub, Browser-Favoriten, Beitreten, ESC-Menü, SERVER-INFO (ohne Abstimmungsseite). <a href="../videos/menus-walkthrough-de.mp4" download>Herunterladen</a></p>
+    </div>
+    <div class="clip">
+      <video controls playsinline preload="none" poster="../videos/chat-styles-de.png" src="../videos/chat-styles-de.mp4"></video>
+      <h3>Chat <small>(38,6 s)</small></h3>
+      <p>Alle / Team / Fireteam, Eingabezeile, Looks A / B / C. <a href="../videos/chat-styles-de.mp4" download>Herunterladen</a></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="https://vanguardmod.com/">vanguardmod.com</a> ·
+    <a href="https://vanguardmod.com/discord">Discord</a> ·
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md">Wie die Videos entstehen</a> ·
+    <a href="https://github.com/vanguardmod/vanguard-media">Quelle und Lizenzhinweise</a>.
+    Keine Cookies, keine Tracker, keine externen Anfragen.
+  </div>
+</footer>
+
+<script>
+  /* HD / mobile toggles for the players with two files (the music trailer,
+     the Hide 'n Seek, the Zombie, the Gun Game and the One in the Chamber
+     video). Why a script at all: <source media> picks
+     the file once by screen width; this lets a phone user switch to 1080p
+     on Wi-Fi (or a desktop user to 720p on a slow line). The choice is not
+     stored anywhere (no cookies, no localStorage) - it lasts for this page
+     view only. Without JavaScript the <source> choice still works.
+     Each toggle names its video in data-for, so one script serves every
+     player on the page (added with the Hide 'n Seek video).
+     The video ids must differ from the section anchors: "zombie" and
+     "gungame" are the <h2> anchors (#zombie, #gungame), so the players
+     are "zombie-video" / "gungame-video" (and "oitc-video" under #oitc). With one id on both,
+     getElementById returned the heading and the switch did nothing
+     (fixed 2026-12-08). */
+  (function () {
+    var toggles = document.querySelectorAll('.toggle[data-for]');
+    for (var k = 0; k < toggles.length; k++) setup(toggles[k]);
+    function setup(toggle) {
+      var v = document.getElementById(toggle.getAttribute('data-for'));
+      if (!v) return;
+      var buttons = toggle.querySelectorAll('button');
+      function mark(q) {
+        for (var i = 0; i < buttons.length; i++) {
+          buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-q') === q ? 'true' : 'false');
+        }
+      }
+      // Which file did the browser pick from the <source> list? currentSrc
+      // is empty until it has chosen, so fall back to the same width rule.
+      function current() {
+        var s = v.currentSrc || '';
+        if (s) return s.indexOf('-720p.mp4') !== -1 ? 'sd' : 'hd';
+        return window.matchMedia('(max-width: 900px)').matches ? 'sd' : 'hd';
+      }
+      mark(current());
+      v.addEventListener('loadedmetadata', function () { mark(current()); });
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener('click', function () {
+          var q = this.getAttribute('data-q');
+          if (q === current()) return;
+          // Keep position and play state across the switch: both files have
+          // the same length and timing, only the resolution differs.
+          var t = v.currentTime, playing = !v.paused;
+          v.src = v.getAttribute('data-' + q);
+          v.load();
+          v.addEventListener('loadedmetadata', function once() {
+            v.removeEventListener('loadedmetadata', once);
+            if (t) v.currentTime = t;
+            if (playing) v.play();
+          });
+          mark(q);
+        });
+      }
+    }
+  })();
+</script>
+</body>
+</html>

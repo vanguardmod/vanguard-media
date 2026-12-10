@@ -1,0 +1,57 @@
+# Tests for the asset helper scripts in tools/ (md3check, tgacheck, wavcheck).
+#
+# Why a workflow in a media repo: the scripts are what asset makers run
+# before an MD3/TGA/WAV goes into the mod pk3, so a broken check would let a
+# broken asset through. The tests build tiny synthetic files on the fly; no
+# game data is downloaded or needed. Python 3.9 is the oldest version the
+# scripts promise to support, 3.13 the newest; Windows is in the matrix
+# because most modelling happens there.
+name: Tools
+
+on:
+  pull_request:
+    paths:
+      - "tools/**"
+      - ".github/workflows/tools.yml"
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/tools.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # ubuntu-24.04, not -latest: setup-python has no 3.9 build for the
+        # newer runner image, and 3.9 is the version we must keep working.
+        os: [ubuntu-24.04, windows-latest]
+        python: ["3.9", "3.13"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      # Standard library only: nothing to install.
+      - name: Unit tests
+        run: python -m unittest discover -s tools/tests -v
+
+      # The scripts must also start as plain commands (argument parsing,
+      # sibling imports) - the unit tests call main() directly.
+      - name: Smoke test the command lines
+        shell: bash
+        run: |
+          python tools/md3check.py --help > /dev/null
+          python tools/tgacheck.py --help > /dev/null
+          python tools/wavcheck.py --help > /dev/null

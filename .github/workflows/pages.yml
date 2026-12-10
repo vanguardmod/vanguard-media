@@ -1,0 +1,113 @@
+# GitHub Pages: a small video player site for the trailer and the clips.
+#
+# Why: the READMEs linked the trailer's GitHub blob page, and on a phone
+# GitHub does not play an MP4 there (it only offers the download). Pages
+# serves the same file as video/mp4 with HTTP Range support, so a plain
+# HTML5 <video> in site/index.html (EN) and site/de/index.html (DE) plays it
+# everywhere. URL: https://vanguardmod.github.io/media/
+#
+# What gets published: ONLY the two pages plus the MP4/PNG files of
+# videos/. Screenshots, GIFs, tools and Markdown stay off the site. The
+# videos are copied into the artifact at build time, so no binary is
+# committed twice. Nothing is re-encoded here: the 720p mobile files
+# (videos/*-720p.mp4) are committed once, encoded by hand (see
+# videos/INDEX.md), because a CI encode would cost minutes per run and
+# could drift from the checked file.
+#
+# Official GitHub actions only (checkout, configure-pages,
+# upload-pages-artifact, deploy-pages). Pull requests only build and check
+# the site; only main deploys.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "videos/**"
+      - ".github/workflows/pages.yml"
+  pull_request:
+    paths:
+      - "site/**"
+      - "videos/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time; a newer push wins, but a deployment already in
+# progress is not cancelled half-way (that could leave Pages without files).
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build site
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble site
+        run: |
+          set -eu
+          mkdir -p _site/videos
+          cp -r site/. _site/
+          cp videos/*.mp4 videos/*.png _site/videos/
+          # Pages would otherwise run the files through Jekyll's rules
+          # (harmless here, but we serve plain files only).
+          touch _site/.nojekyll
+          du -sh _site
+          ls -l _site _site/de _site/videos
+
+      # Every local src/poster/href/data-* path in the pages must exist in the
+      # artifact, so a renamed clip cannot leave a dead player on the site.
+      # External links (https://) are not fetched.
+      - name: Check local links
+        shell: python
+        run: |
+          import os, re, sys
+          bad = 0
+          for page in ("_site/index.html", "_site/de/index.html"):
+              html = open(page, encoding="utf-8").read()
+              base = os.path.dirname(page)
+              refs = re.findall(r'(?:src|poster|href|data-sd|data-hd)="([^"]+)"', html)
+              for ref in refs:
+                  if re.match(r"^[a-z]+:", ref) or ref.startswith("#"):
+                      continue
+                  path = os.path.normpath(os.path.join(base, ref.split("#")[0]))
+                  if ref.endswith("/"):
+                      path = os.path.join(path, "index.html")
+                  if not os.path.exists(path):
+                      print(f"::error file={page}::missing {ref} ({path})")
+                      bad += 1
+              print(f"{page}: {len(refs)} references checked")
+          sys.exit(1 if bad else 0)
+
+      - name: Configure Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

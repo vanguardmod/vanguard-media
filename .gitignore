@@ -1,0 +1,17 @@
+# Python byte code from running the scripts in tools/.
+__pycache__/
+*.pyc
+
+# Safety net: this repository never holds game data or third-party assets
+# (see tools/ASSET-GUIDE.md, "Origin and licence"). Models, textures, sounds
+# and pk3s belong in the mod repository (vanguardmod/vanguard-mod, etmain/), and
+# stock ET files belong nowhere in git. The tool tests build synthetic files
+# in temporary folders, so nothing here needs these formats.
+*.pk3
+*.md3
+*.mdc
+*.mds
+*.mdm
+*.mdx
+*.tga
+*.wav

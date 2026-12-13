@@ -20,6 +20,9 @@ to the date.
 - `tools/video/`: recipe for the One in the Chamber gameplay video: `trailer_music.py cut --cut oitc` (cut list `CUT_OITC`, EN + DE texts `TEXT_OITC`), `clip_oitcround.py` (bot-only `vg_mode oitc` rounds as a spectator demo; the camera follows the closest bot with a loaded pistol and a killer for 6 s after his kill), `trailer_music_beats_oitc.json`; `render.py --seek S --length L` renders only a window of a demo (a full 1080p render of a long demo is slow); `youtube_art.py` thumbnail entry `oitc-gameplay`.
 - `fun-modes/fun-modes-hns-noclock{,-scoreboard}{,-de}.png`: Hide 'n Seek without a map clock (mod v0.22.0 default `vg_fun_hns_maptime 0`, `vg_fun_hns_maxrounds 8`): the clock counts up and the scoreboard MISSION TIME / EINSATZZEIT shows the time played, EN + DE, same build; INDEX rows added.
 
+### Removed
+- `website/` and `gifs/website-*` (2026-12-13): 66 page shots and GIFs (with their `-still.png`) whose page text uses wording that the public repositories no longer use (headers, footers, feature and download blurbs, docs chapter titles). They come back when the pages are re-shot with the neutral wording. `website/INDEX.md` and `gifs/INDEX.md` rows removed; the remaining website shots are unchanged.
+
 ### Fixed
 - Player site (`site/index.html`, `site/de/index.html`): the HD / 720p switch of the Zombie and Gun Game videos did nothing, because the `<video>` had the same id as its section heading (`zombie`, `gungame`) and the toggle script found the heading. The players are now `zombie-video` / `gungame-video`; the anchors `#zombie` / `#gungame` are unchanged.
 

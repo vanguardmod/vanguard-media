@@ -20,11 +20,15 @@ to the date.
 - `tools/video/`: recipe for the One in the Chamber gameplay video: `trailer_music.py cut --cut oitc` (cut list `CUT_OITC`, EN + DE texts `TEXT_OITC`), `clip_oitcround.py` (bot-only `vg_mode oitc` rounds as a spectator demo; the camera follows the closest bot with a loaded pistol and a killer for 6 s after his kill), `trailer_music_beats_oitc.json`; `render.py --seek S --length L` renders only a window of a demo (a full 1080p render of a long demo is slow); `youtube_art.py` thumbnail entry `oitc-gameplay`.
 - `fun-modes/fun-modes-hns-noclock{,-scoreboard}{,-de}.png`: Hide 'n Seek without a map clock (mod v0.22.0 default `vg_fun_hns_maptime 0`, `vg_fun_hns_maxrounds 8`): the clock counts up and the scoreboard MISSION TIME / EINSATZZEIT shows the time played, EN + DE, same build; INDEX rows added.
 
+### Removed
+- `website/` and `gifs/website-*` (2026-12-13): 66 page shots and GIFs (with their `-still.png`) whose page text uses wording that the public repositories no longer use (headers, footers, feature and download blurbs, docs chapter titles). They come back when the pages are re-shot with the neutral wording. `website/INDEX.md` and `gifs/INDEX.md` rows removed; the remaining website shots are unchanged.
+
 ### Fixed
 - Player site (`site/index.html`, `site/de/index.html`): the HD / 720p switch of the Zombie and Gun Game videos did nothing, because the `<video>` had the same id as its section heading (`zombie`, `gungame`) and the toggle script found the heading. The players are now `zombie-video` / `gungame-video`; the anchors `#zombie` / `#gungame` are unchanged.
 
 ### Changed
 
+- Neutral wording for the protection of the official servers (2026-12-13), EN + DE: `config-builder/config-builder-{identity,admin-levels,admin-greeting,validation}{,-de}.png`, `config-builder/config-builder-{fun,voting}.png` and the config-builder GIFs in `gifs/` (`admin-levels`, `export`, `language-switch`, `profile-validation`, each `{,-de}` where it exists, plus their `-still.png`) show the 17-tab list of the public config builder: the extra entry below "Fun Mode (vg_fun)" is painted out in every frame (frame count and timing unchanged, every frame checked). `menus/menus-adminpanel-bans-{en,de}.png`: the outdated hint line under the ban list is removed (the current mod says "Global bans are not listed here ..."). README repository table: "the global ban list". `tools/video/clip_tripmine.py`: neutral comment. CI: the leak guard is the strict variant shared by every public VanguardMod repository (`.github/workflows/leak-guard.yml`).
 - `cup/cup-veto-panel{,-de}.png` re-shot with the published mod v0.24.1 release build (server ZIP qagame + `vanguard_v000.024.001.pk3`): v0.24.1 fixed the panel texts, which now read "picked by the Axis" / "banned by the Allies" and in German "Wahl der Achse" / "Bann der Alliierten" (v0.24.0 showed "pick of Axis" and "Wahl von Alliierte"). Same recipe, size and names (goldrush, 8 Omni-bots, bo3 after four steps), 1920x1080, every frame checked; INDEX rows updated. The other cup shots show no changed text and stay.
 - README: the `vanguardmod/vanguard-media` row of the repository table mentions the videos (trailer, gameplay videos, feature clips and the player on GitHub Pages); it still said only screenshots and GIFs.
 
@@ -160,7 +164,7 @@ to the date.
 
 ### Changed
 
-- `website/`: every page and panel shot re-taken from website staging 665c51b (UI fix sweep: icon-only phone topbar, stacked ban/server tables on phones, sticky footer, panel dates as `Y-m-d H:i`, narrower panel tables, ban id as ban title, server-admin ban status, WolfGuard ban list page, tracker DE texts, downloads manual labels). The ban detail and appeal shots now use a ban id from the demo set (the old ban detail shot showed the 404 page). Coming-soon and error 403/419/429/500/503 shots are unchanged. `website/INDEX.md` updated.
+- `website/`: every page and panel shot re-taken from website staging 665c51b (UI fix sweep: icon-only phone topbar, stacked ban/server tables on phones, sticky footer, panel dates as `Y-m-d H:i`, narrower panel tables, ban id as ban title, server-admin ban status, global ban list page, tracker DE texts, downloads manual labels). The ban detail and appeal shots now use a ban id from the demo set (the old ban detail shot showed the 404 page). Coming-soon and error 403/419/429/500/503 shots are unchanged. `website/INDEX.md` updated.
 - `menus/menus-adminfun{,-l3}-{en,de}.png` and `menus/menus-admin-{en,de}.png` cropped to the menu window (912x673): the originals showed a faint chat line ("... hat allen Funken unter die Füße gesprüht") under the window. Window content unchanged.
 - `menus/menus-admin-{en,de}.png`: re-shot on a fun server with the v0.13.0 candidate: new FUN ... button in the player column.
 - `gifs/hitboxes-moving-compare.gif` (+ still) re-cut to 16:9 (640x360), the aspect the website and manual layouts expect.

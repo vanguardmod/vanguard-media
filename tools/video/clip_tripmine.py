@@ -81,9 +81,8 @@ def setup():
     # Axis engineer (class 2)
     etrig.cmd('team r 2')
     time.sleep(3)
-    # Wait for the game to come up. Match on the engine's own InitGame line only;
-    # the server-log signature of the anti-cheat init is intentionally not referenced
-    # here so this public media tool never documents backend log lines.
+    # Wait for the game to come up. Match on the engine's own InitGame line
+    # only: a public media tool documents nothing but stock engine log lines.
     if not etrig.wait_log(etrig.games_log(), r'InitGame', 5):
         pass
     # wait for the warm-up to end (the server log says when)

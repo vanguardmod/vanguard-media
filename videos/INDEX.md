@@ -44,15 +44,16 @@ FAVORITES tab with the rig server; never the INTERNET tab.
 |---|---|---|---|---|
 | `trailer-music.mp4` | Trailer cut to the beat of the music (150 BPM; every cut on a beat): title card, bot battles (Gun Game rounds of 12 Omni-bots on oasis and goldrush, watched as a spectator), server hub and browser, trip mine (the blast on a downbeat), Gun Game race with the round banner, hider cam, the new chat (the window opens on a downbeat), end card with vanguardmod.com and the music credit. Captions in English | 2:04.8 (the track's length), 43.7 MB, 1920x1080 | `trailer_music.py cut` (cut list `CUT_EN`, analysis `trailer_music_beats.json`); extra footage `clip_battle.py` | music only |
 | `trailer-music-de.mp4` | the same with German captions and cards and the German clips | 2:04.8, 43.7 MB, 1920x1080 | `trailer_music.py cut --lang de` | music only |
-| `trailer-music-720p.mp4` | 720p copy of `trailer-music.mp4` for phones (the player site picks it on small screens) | 2:04.8, 24.6 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
+| `trailer-music-720p.mp4` | 720p copy of `trailer-music.mp4` for phones and the player site (the site plays it on every screen) | 2:04.8, 24.6 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
 | `trailer-music-de-720p.mp4` | 720p copy of `trailer-music-de.mp4` | 2:04.8, 24.6 MB, 1280x720 | as above | music only |
 
-**Player site:** <https://vanguardmod.github.io/media/> (EN) and
-<https://vanguardmod.github.io/media/de/> (DE), GitHub Pages built from
+**Player site:** <https://vanguardmod.github.io/vanguard-media/> (EN) and
+<https://vanguardmod.github.io/vanguard-media/de/> (DE), GitHub Pages built from
 `site/` by `.github/workflows/pages.yml`. GitHub's file page does not play
-an MP4 on a phone, so the READMEs link the player. It plays the 720p copy
-on screens up to 900 px wide and the 1080p file elsewhere, with an HD /
-mobile switch; the clips above are playable there too.
+an MP4 on a phone, so the READMEs link the player. It plays the 720p
+copies; the 1080p files are download links into this repository (a Pages
+site may be at most 1 GB, so the build copies only the files the pages
+reference); the clips above are playable there too.
 
 The 720p copies were made once by hand with the bundled ffmpeg of
 imageio-ffmpeg (two-pass, so the size is predictable; a CRF 22 encode came
@@ -81,7 +82,7 @@ music. The track itself is not in this repository.
 von Anton Vlasov (Pixabay, Pixabay Content License); die Lizenzhinweise
 des Repos gelten nur für unser eigenes Bildmaterial, nicht für die Musik.
 `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser (auch auf dem
-Handy): <https://vanguardmod.github.io/media/de/>.
+Handy): <https://vanguardmod.github.io/vanguard-media/de/>.
 
 ## Hide 'n Seek gameplay video
 
@@ -89,7 +90,7 @@ Handy): <https://vanguardmod.github.io/media/de/>.
 |---|---|---|---|---|
 | `hns-gameplay.mp4` | The Hide 'n Seek game mode cut to the beat (101.6 BPM; every cut on a beat): title card, captions explain the rules - the hiders run off with knives ("HIDE!"), the seeker's blindfold counts down ("THE SEEKERS WAIT") and lifts exactly on the first drop, the hunt ("SEEK!"), the F5 hider cam and the visibility meter, a seeker at the hider's window whose shot lands on the second drop, finds, "THE SEEKERS WIN", "THE HIDERS WIN" ("SURVIVE") on the third drop, end card with vanguardmod.com and the music credit. Captions in English; with and without HUD; oasis and adlernest_hns, bots only | 1:32.7 (the track's length), 31.6 MB, 1920x1080 | `trailer_music.py cut --cut hns` (cut list `CUT_HNS`, analysis `tools/video/trailer_music_beats_hns.json`); footage `clip_hnsround.py` (bot rounds as spectator demos, rendered with `render.py --stream`), `clip_hnslive.py` (live hider take, `--seeker` take) | music only |
 | `hns-gameplay-de.mp4` | the same with German cards and captions (the mod's own words: VERSTECKEN, VERSTECK DICH!, SUCHE!, VERSTECK-KAMERA, SICHTBARKEIT, ÜBERLEBT); the game HUD in the footage stays English | 1:32.7, 31.6 MB, 1920x1080 | `trailer_music.py cut --cut hns --lang de` | music only |
-| `hns-gameplay-720p.mp4` | 720p copy of `hns-gameplay.mp4` for phones (the player site picks it on small screens) | 1:32.7, 20.4 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
+| `hns-gameplay-720p.mp4` | 720p copy of `hns-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:32.7, 20.4 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
 | `hns-gameplay-de-720p.mp4` | 720p copy of `hns-gameplay-de.mp4` | 1:32.7, 20.5 MB, 1280x720 | as above | music only |
 
 Footage: mod v0.19.1 (built from the release tag), recorded 2026-12-07 on
@@ -119,7 +120,7 @@ music. The track itself is not in this repository.
 Elijah K (Pixabay, Pixabay Content License); die Lizenzhinweise des Repos
 gelten nur für unser eigenes Bildmaterial, nicht für die Musik. `-720p` =
 kleinere Kopie fürs Handy. Abspielen im Browser:
-<https://vanguardmod.github.io/media/de/#hide-n-seek>.
+<https://vanguardmod.github.io/vanguard-media/de/#hide-n-seek>.
 
 ## Zombie gameplay video
 
@@ -127,7 +128,7 @@ kleinere Kopie fürs Handy. Abspielen im Browser:
 |---|---|---|---|---|
 | `zombie-gameplay.mp4` | The Zombie game mode cut to the beat (130.4 BPM; every cut on a bar): title card, then captions explain the rules - the countdown while everybody is human ("SPREAD OUT"), patient zero picked exactly on the first drop ("PATIENT ZERO"; HUD "Humans 10 : 4 Zombies"), green-tinted zombies with claws only ("ZOMBIES"), knife infections ("INFECTION"), the humans shooting back ("HUMANS"), "THE ZOMBIES WIN THE ROUND" ("NOBODY LEFT"), the "LAST HUMAN" alert after the breakdown and his "THE HUMANS SURVIVE" ("SURVIVE"), a new countdown, fast cuts, a second "THE HUMANS SURVIVE", end card with vanguardmod.com and the music credit. With HUD (the "Humans n : n Zombies" line is part of the subject); oasis, goldrush and radar, bots only | 2:07.1 (the track's length), 46.7 MB, 1920x1080 | `trailer_music.py cut --cut zombie` (cut list `CUT_ZOMBIE`, analysis `tools/video/trailer_music_beats_zombie.json`); footage `clip_zombieround.py` (bot rounds as spectator demos, rendered with `render.py --stream`) | music only |
 | `zombie-gameplay-de.mp4` | the same with German cards and captions (VERTEILT EUCH, PATIENT NULL, INFEKTION, MENSCHEN, KEINER MEHR ÜBRIG, LETZTER MENSCH, ÜBERLEBT); the game HUD in the footage stays English | 2:07.1, 46.7 MB, 1920x1080 | `trailer_music.py cut --cut zombie --lang de` | music only |
-| `zombie-gameplay-720p.mp4` | 720p copy of `zombie-gameplay.mp4` for phones (the player site picks it on small screens) | 2:07.1, 24.9 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
+| `zombie-gameplay-720p.mp4` | 720p copy of `zombie-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 2:07.1, 24.9 MB, 1280x720 | encoded once from the 1080p file, see below | music only |
 | `zombie-gameplay-de-720p.mp4` | 720p copy of `zombie-gameplay-de.mp4` | 2:07.1, 24.9 MB, 1280x720 | as above | music only |
 
 Footage: mod v0.20.0 (server ZIP qagame + `vanguard_v000.020.000.pk3` from
@@ -166,7 +167,7 @@ v0.20.0, nur Bots). Musik: "Gaming Stream (Arcade Session)" von Alex
 Morgan (Pixabay, Pixabay Content License); die Lizenzhinweise des Repos
 gelten nur für unser eigenes Bildmaterial, nicht für die Musik. `-720p` =
 kleinere Kopie fürs Handy. Abspielen im Browser:
-<https://vanguardmod.github.io/media/de/#zombie>.
+<https://vanguardmod.github.io/vanguard-media/de/#zombie>.
 
 ## Gun Game gameplay video
 
@@ -174,7 +175,7 @@ kleinere Kopie fürs Handy. Abspielen im Browser:
 |---|---|---|---|---|
 | `gungame-gameplay.mp4` | The Gun Game mode cut to the beat (100 BPM; every cut on a beat, step-ups and banners on bars): title card, the countdown and "GUN GAME: go!" ("ONE KILL, NEXT WEAPON"), then the climb up a 10-step ladder seen over the leader's shoulder - Thompson, MP40, Sten ("YOUR STEP": the HUD line "Step n/10 weapon next: ... Leader: ..."), FG42, Browning ("THE LADDER"), Bazooka with a killing spree, flamethrower, rifle grenade, a double kill with explosions ("DOUBLE KILL!"), akimbo pistols; the middle of the ladder at dusk and in the snow; "LAST STEP" with the knife exactly on the second drop ("LAST STEP: THE KNIFE"), the knife hunt, "[BOT]Hitnrun WINS THE ROUND" ("FIRST THROUGH THE LADDER") and a second banner, end card with vanguardmod.com and the music credit. With HUD (the step line is the subject); oasis, goldrush and fueldump, bots only | 2:20.4 (the track's length), 49.6 MB, 1920x1080 | `trailer_music.py cut --cut gungame` (cut list `CUT_GUNGAME`, analysis `tools/video/trailer_music_beats_gungame.json`); footage `clip_gungameround.py` (bot rounds as spectator demos, rendered with `render.py --stream`) | music only |
 | `gungame-gameplay-de.mp4` | the same with German cards and captions (EIN KILL, NÄCHSTE WAFFE / DEINE STUFE / DIE LEITER / DOPPEL-KILL! / LETZTE STUFE: DAS MESSER / ALS ERSTER DURCH DIE LEITER); the game HUD in the footage stays English | 2:20.4, 49.6 MB, 1920x1080 | `trailer_music.py cut --cut gungame --lang de` | music only |
-| `gungame-gameplay-720p.mp4` | 720p copy of `gungame-gameplay.mp4` for phones (the player site picks it on small screens) | 2:20.4, 27.7 MB, 1280x720 | two passes at 1400 kbit/s, the recipe of the Zombie video above | music only |
+| `gungame-gameplay-720p.mp4` | 720p copy of `gungame-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 2:20.4, 27.7 MB, 1280x720 | two passes at 1400 kbit/s, the recipe of the Zombie video above | music only |
 | `gungame-gameplay-de-720p.mp4` | 720p copy of `gungame-gameplay-de.mp4` | 2:20.4, 27.7 MB, 1280x720 | as above | music only |
 
 Footage: mod v0.20.1 (server ZIP qagame + `vanguard_v000.020.001.pk3` from
@@ -219,7 +220,7 @@ oben). Musik: "Gaming Music" von ikoliks_aj
 ([Pixabay](https://pixabay.com/music/video-games-gaming-gaming-music-614619/), Pixabay Content License); die
 Lizenzhinweise des Repos gelten nur für unser eigenes Bildmaterial, nicht
 für die Musik. `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser:
-<https://vanguardmod.github.io/media/de/#gungame>.
+<https://vanguardmod.github.io/vanguard-media/de/#gungame>.
 
 ## One in the Chamber gameplay video
 
@@ -227,7 +228,7 @@ für die Musik. `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser:
 |---|---|---|---|---|
 | `oitc-gameplay.mp4` | The One in the Chamber mode cut to the beat (113.3 BPM; every cut on a beat, kills and banners on bars): title card, the countdown with the mode's rule line ("ONE BULLET": a knife and a pistol with one bullet, every man for himself), then on the first drop a pistol kill ("ONE HIT, ONE KILL"), the bullet back after a kill ("BULLET BACK"), the knife once the chamber is empty ("MISSED?"), a bot with seven kills ("LIVES, BULLETS, KILLS": the HUD lines "round N  X of Y left  m:ss" and "Lives n  Bullets n  Kills n"), a crowd at a door, knife melee and a pistol kill up close at dusk; in the breakdown the hurry-up with its red vignette ("HURRY UP"); on the second drop kill streaks, "... is out of lives" ("THREE LIVES"), the last players, "[BOT]Ivor WINS THE ROUND" ("LAST ONE STANDING") and a second banner, end card with vanguardmod.com and the music credit. With HUD (the mode's lines are the subject); oasis and goldrush, bots only | 2:01.4 (the track's length), 43.6 MB, 1920x1080 | `trailer_music.py cut --cut oitc` (cut list `CUT_OITC`, analysis `tools/video/trailer_music_beats_oitc.json`); footage `clip_oitcround.py` (bot rounds as spectator demos), rendered in 1080p only in the windows the cut uses (`render.py --seek --length --stream`) | music only |
 | `oitc-gameplay-de.mp4` | the same with German cards and captions (EINE KUGEL / EIN TREFFER, EIN ABSCHUSS / KUGEL ZURÜCK / DANEBEN? / LEBEN, KUGELN, ABSCHÜSSE / HURRY UP / DREI LEBEN / WER ZULETZT STEHT) and the German HUD from the same demos (`render.py --lang de`: "Leben n  Kugeln n  Abschüsse n", "... GEWINNT DIE RUNDE"; the mode name stays "One in the Chamber", as in the mod) | 2:01.4, 43.6 MB, 1920x1080 | `trailer_music.py cut --cut oitc --lang de` | music only |
-| `oitc-gameplay-720p.mp4` | 720p copy of `oitc-gameplay.mp4` for phones (the player site picks it on small screens) | 2:01.4, 23.8 MB, 1280x720 | two passes at 1400 kbit/s, the recipe of the Zombie video above | music only |
+| `oitc-gameplay-720p.mp4` | 720p copy of `oitc-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 2:01.4, 23.8 MB, 1280x720 | two passes at 1400 kbit/s, the recipe of the Zombie video above | music only |
 | `oitc-gameplay-de-720p.mp4` | 720p copy of `oitc-gameplay-de.mp4` | 2:01.4, 23.8 MB, 1280x720 | as above | music only |
 
 Footage: mod v0.22.0 (server ZIP qagame + `vanguard_v000.022.000.pk3` from
@@ -278,7 +279,79 @@ Musik: "Phonk" von lnplusmusic
 ([Pixabay](https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/), Pixabay Content License); die
 Lizenzhinweise des Repos gelten nur für unser eigenes Bildmaterial, nicht
 für die Musik. `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser:
-<https://vanguardmod.github.io/media/de/#oitc>.
+<https://vanguardmod.github.io/vanguard-media/de/#oitc>.
+
+## Trickjump gameplay video
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `trickjump-gameplay.mp4` | The Trickjump mode cut to the beat (109.3 BPM; every cut on a bar): title card, the course as glowing outlines ("THE COURSE"), the clock that starts when the runner leaves the start zone ("THE CLOCK"), the speed meter ("SPEED METER"), checkpoint splits against the personal best and the server record ("SPLITS"), a finish with "NEW SERVER RECORD" ("NEW PERSONAL BEST", "SERVER RECORD"), practice with `/save` and `/load` ("PRACTICE") and `/tjreset` ("BACK TO THE START"), no damage and the endless sprint ("NOBODY GETS HURT", "ENDLESS SPRINT"), an admin placing the zones with `/vg_tj_zone` ("BUILD A COURSE"), the named missing checkpoints ("IN ORDER"), a montage of the record run in first and third person with the finish on the loudest bar, end card with vanguardmod.com and the music credit. With HUD (timer, UPS, splits are the subject); oasis, one player "Runner", no bots | 1:40.0 (the song's length), 35.8 MB, 1920x1080 | `trailer_music.py cut --cut tj` (cut list `CUT_TJ`); footage: client demos of scripted runs on a course placed in the Axis garrison streets, rendered frame-exact with the HUD (`render.py`). The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `trickjump-gameplay-de.mp4` | the same with German cards and captions (DER PARCOURS / DIE UHR / TEMPO / ZWISCHENZEITEN / NEUE PERSÖNLICHE BESTZEIT / SERVERREKORD / ÜBEN / ZURÜCK ZUM START / NIEMAND WIRD VERLETZT / ENDLOS SPRINTEN / EIGENE PARCOURS / DER REIHE NACH) and the German HUD from the same demos ("NEUER SERVERREKORD", "Position gespeichert", "Lauf abgebrochen (/load)", "Checkpoints fehlen") | 1:40.0, 35.9 MB, 1920x1080 | `trailer_music.py cut --cut tj --lang de` | music only |
+| `trickjump-gameplay-720p.mp4` | 720p copy of `trickjump-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:40.0, 20.4 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `trickjump-gameplay-de-720p.mp4` | 720p copy of `trickjump-gameplay-de.mp4` | 1:40.0, 20.4 MB, 1280x720 | as above | music only |
+
+Footage: mod v0.24.1 (the public release: server qagame and pk3 from the
+release, no DEVELOPMENT BUILD tag), recorded on the video rig, map oasis,
+`vg_mode trickjump` with the default mode settings (knife only, endless
+sprint). Every timed run ran under `map` (not `devmap`), so the mode stored
+each time; the inputs are scripted (keys and one mouse turn), not a
+human player. The player is called "Runner", the only name in the video.
+The DE pieces start on the same game moments as the EN pieces (the DE
+renders are offset by 0 to 1.1 s, measured per take with `align.py`).
+Checks, EN and DE: every frame (frame difference; no stray frame; the
+only hard jumps inside a piece are the white flash fades on the drops
+and the `/load` and `/tjreset` teleports), a contact sheet of every piece
+and a sheet of the text areas once per second: no console, menus,
+cursor, chat caret, DEVELOPMENT BUILD tag or debug lines; only "Runner"
+and the mode's own lines. Not shown: the intermission's record bar
+(it is not in demo playback).
+
+**Music:** "Weightless" by wahke, the project owner, who holds the rights;
+credited on the end card ("Music: wahke – Weightless"). The song is in
+this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus Trickjump im Takt der Musik (EN/DE, 1:40.0,
+Mod v0.24.1): Parcours mit Startzone, Checkpoints und Ziel, Uhr,
+Tempoanzeige, Zwischenzeiten, Serverrekord, Üben mit /save, /load und
+/tjreset, eigene Parcours mit /vg_tj_zone. Die deutsche Fassung zeigt auch
+das Spiel-HUD auf Deutsch. Musik: "Weightless" von wahke (eigener Song des
+Projektinhabers). `-720p` = kleinere Kopie fürs Handy. Abspielen im
+Browser: <https://vanguardmod.github.io/vanguard-media/de/#trickjump>.
+
+## Last Man Standing gameplay video
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `lms-gameplay.mp4` | The Last Man Standing mode cut to the beat (131.8 BPM; every cut on a bar): title card, the countdown ("COUNTDOWN") and the rule line ("ONE LIFE": nobody respawns), free-for-all fights ("EVERY MAN FOR HIMSELF"), the round line counting the players left ("WHO IS LEFT"), a player out and spectating ("OUT"), the hurry-up that drains health ("HURRY UP"), the round banner "... IS THE LAST MAN STANDING" ("THE LAST MAN STANDING"), the team variant ("TEAM VARIANT") with a medic revive in time ("REVIVE IN TIME"), "2 lives per round" ("MORE LIVES"), the map result ("BEST OF THE MAP"), end card with vanguardmod.com and the music credit; the song fades out over the end card. With HUD (the mode's lines are the subject); oasis and goldrush, bots only | 2:19.8, 50.7 MB, 1920x1080 | `trailer_music.py cut --cut lms` (cut list `CUT_LMS`); footage: three bot takes (free-for-all, team variant, 2 lives) as spectator demos, rendered frame-exact with the HUD (`render.py`). The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `lms-gameplay-de.mp4` | the same with German cards and captions (EIN LEBEN / JEDER GEGEN JEDEN / WER IST ÜBRIG / RAUS / HURRY UP / STEHT ALS LETZTER / TEAMVARIANTE / RECHTZEITIG WIEDERBELEBEN / MEHR LEBEN / BESTER DER MAP) and the German HUD from the same demos; every piece shows the same game moment as in the EN video | 2:19.8, 50.7 MB, 1920x1080 | `trailer_music.py cut --cut lms --lang de` | music only |
+| `lms-gameplay-720p.mp4` | 720p copy of `lms-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 2:19.8, 28.1 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `lms-gameplay-de-720p.mp4` | 720p copy of `lms-gameplay-de.mp4` | 2:19.8, 28.1 MB, 1280x720 | as above | music only |
+
+Footage: mod v0.24.1 (the public release, no DEVELOPMENT BUILD tag),
+recorded on the video rig with Omni-bots and a spectator only:
+free-for-all on oasis (16 bots, one life, an early hurry-up), the team
+variant with medics, and a take with 2 lives per round. Every cvar of the
+mode was set per take. Everything is the bots' own play, nothing staged.
+The DE renders run 0.3 to 0.53 s apart from the EN renders (measured per
+take with `align.py` at several moments); the cut corrects that, so every
+DE piece starts on the same game moment as its EN piece. Checks, EN and
+DE: every frame (frame difference; the unplanned jumps left are muzzle
+flashes, explosions and the switch after a bot dies), a contact sheet of
+every piece, a sheet of the text areas once per second: no console,
+menus, cursor, chat caret, DEVELOPMENT BUILD tag, admin lines or debug
+text; only bot names and the mode's own lines.
+
+**Music:** "Last Heartbeat" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – Last Heartbeat"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus Last Man Standing im Takt der Musik (EN/DE,
+2:19.8, Mod v0.24.1, nur Bots): ein Leben, jeder gegen jeden, Hurry-up,
+wer zuletzt steht, die Teamvariante mit Wiederbelebung und mehr Leben pro
+Runde. Die deutsche Fassung zeigt auch das Spiel-HUD auf Deutsch. Musik:
+"Last Heartbeat" von wahke (eigener Song des Projektinhabers). `-720p` =
+kleinere Kopie fürs Handy. Abspielen im Browser:
+<https://vanguardmod.github.io/vanguard-media/de/#lms>.
 
 Not shown: the INTERNET tab of the browser (third-party servers). The
 browser shows the ET: Legacy master's MOTD line ("*** 2.86.2

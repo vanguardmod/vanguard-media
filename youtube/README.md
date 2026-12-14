@@ -9,7 +9,7 @@ with chapters, tags, thumbnails and the channel art.
      tokens for it exist in any of our repositories, and none should.
      The owner decided 2026-12-08: the channel is ENGLISH ONLY - only
      the EN video versions and EN texts go up. The German videos stay on
-     the player site (vanguardmod.github.io/media/de/) and GitHub. -->
+     the player site (vanguardmod.github.io/vanguard-media/de/) and GitHub. -->
 
 **English only.** Only the English versions of the videos are uploaded;
 all texts here are English.
@@ -26,11 +26,14 @@ all texts here are English.
 | [`videos/zombie-gameplay.md`](videos/zombie-gameplay.md) | Zombie gameplay |
 | [`videos/gungame-gameplay.md`](videos/gungame-gameplay.md) | Gun Game gameplay |
 | [`videos/oitc-gameplay.md`](videos/oitc-gameplay.md) | One in the Chamber (built-in game mode since mod v0.22.0) |
-| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png) |
+| [`videos/trickjump-gameplay.md`](videos/trickjump-gameplay.md) | Trickjump (game mode since mod v0.21.0) |
+| [`videos/lms-gameplay.md`](videos/lms-gameplay.md) | Last Man Standing (game mode since mod v0.21.0) |
+| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png) |
 
 The video files themselves are the English 1080p masters in
 [`../videos/`](../videos/INDEX.md): `trailer-music.mp4`,
-`hns-gameplay.mp4`, `zombie-gameplay.mp4`, `gungame-gameplay.mp4` (never
+`hns-gameplay.mp4`, `zombie-gameplay.mp4`, `gungame-gameplay.mp4`,
+`oitc-gameplay.mp4`, `trickjump-gameplay.mp4`, `lms-gameplay.mp4` (never
 the `-de` or `-720p` copies).
 
 Thumbnails, banner and avatar are made by
@@ -42,6 +45,12 @@ chat caret, DEVELOPMENT BUILD tag, debug lines, fireteam prompts or
 third-party server names; only bot names. The stills: trailer 0:37
 (flamethrower, no HUD), Hide 'n Seek 0:28 (no HUD), Zombie 1:46, Gun
 Game 1:56.4 (the round banner of a bot), One in the Chamber 1:10.5 (bots charge across the square, a pistol in the foreground).
+Trickjump and Last Man Standing take their stills from the English
+renders, not from the finished videos, because a caption lies over the
+same shot in the video (Trickjump: the record run in third person, a
+frame the re-cut no longer uses; Last Man Standing: the round banner
+"[BOT]Newbie IS THE LAST MAN STANDING"); the PNGs are ready-made in
+`thumbnails/`, see the notes in each video's file.
 
 ## Upload order
 
@@ -50,6 +59,8 @@ Game 1:56.4 (the round banner of a bot), One in the Chamber 1:10.5 (bots charge 
 3. Zombie (`zombie-gameplay.mp4`)
 4. Gun Game (`gungame-gameplay.mp4`)
 5. One in the Chamber (`oitc-gameplay.mp4`)
+6. Trickjump (`trickjump-gameplay.mp4`)
+7. Last Man Standing (`lms-gameplay.mp4`)
 
 The trailer goes first so the gameplay videos' cards and end screens
 can point to it. Spread the gameplay videos over a few days if you like
@@ -123,10 +134,12 @@ Open the video's file in [`videos/`](videos/) and copy field by field.
 
 ## 3. Content ID and the music
 
-All five videos use music from Pixabay under the
+The first five videos use music from Pixabay under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/)
 (use in videos allowed, also on YouTube; no
-attribution required - we credit anyway):
+attribution required - we credit anyway). Trickjump and Last Man
+Standing use songs by wahke, the project owner, who holds the rights
+(credited on the end card and in the description):
 
 | Video | Track | Pixabay page |
 |---|---|---|
@@ -135,6 +148,8 @@ attribution required - we credit anyway):
 | Zombie | "Gaming Stream (Arcade Session)" by Alex Morgan | https://pixabay.com/music/synthwave-gaming-stream-arcade-session-578484/ |
 | Gun Game | "Gaming Music" by ikoliks_aj | https://pixabay.com/music/video-games-gaming-gaming-music-614619/ |
 | One in the Chamber | "Phonk" by lnplusmusic | https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/ |
+| Trickjump | "Weightless" by wahke (own song) | - |
+| Last Man Standing | "Last Heartbeat" by wahke (own song) | - |
 
 Some Pixabay tracks are also registered with Content ID by third
 parties, so a **copyright claim** can appear in the "Checks" step or

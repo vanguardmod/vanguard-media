@@ -22,7 +22,7 @@ so the book stays buildable from one repo.
 | `config-builder/` | Config Builder GUI, English and German |
 | `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
 | `videos/` | Short feature clips (15–40 s MP4 with sound, poster PNG next to each): Gun Game, trip mine, Hide 'n Seek hider cam, menus, chat, plus the trailer, the music trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos; own `INDEX.md`, see "Videos" below |
-| `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/vanguard-media/> (EN) and [`/de/`](https://vanguardmod.github.io/vanguard-media/de/) (DE): music trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos with an HD / mobile switch, and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies the MP4/PNG files from `videos/` in at build time. No external requests, cookies or trackers |
+| `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/vanguard-media/> (EN) and [`/de/`](https://vanguardmod.github.io/vanguard-media/de/) (DE): music trailer and the Hide 'n Seek, Zombie, Gun Game, One in the Chamber, Trickjump and Last Man Standing gameplay videos (the site plays their 720p copies; the 1080p files are download links into this repository), and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies in at build time only the files of `videos/` that the pages reference (a Pages site may be at most 1 GB). No external requests, cookies or trackers |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
 | `youtube/` | YouTube upload package (English only): paste-ready titles, descriptions with chapters and tags per video, thumbnails (1280x720), channel banner and avatar, channel texts and the owner's upload checklist; own [`README.md`](youtube/README.md). Images made by `tools/video/youtube_art.py` |
 | `tools/` | Asset guide for model, texture and sound makers, plus our check scripts `md3check.py`, `tgacheck.py`, `wavcheck.py` (MIT); see below. `tools/video/`: the video pipeline that makes the clips in `videos/` (MIT) |
@@ -61,9 +61,11 @@ bots). Details and recipes: [`videos/INDEX.md`](videos/INDEX.md).
 **Watch in the browser (also on phones):** <https://vanguardmod.github.io/vanguard-media/>
 (English) · <https://vanguardmod.github.io/vanguard-media/de/> (Deutsch). GitHub's own
 file page does not play an MP4 on a phone, so the project READMEs link this
-player instead (GitHub Pages, built from `site/`). Phones get the 720p
-music trailer (`trailer-music{,-de}-720p.mp4`) by default, desktops the 1080p
-file; an HD / mobile switch under the player changes it.
+player instead (GitHub Pages, built from `site/`). The player plays the
+720p copies (`*-720p.mp4`); "Download 1080p" under each player fetches the
+1080p file from this repository. (A Pages site may be at most 1 GB, and
+all 1080p files together are larger, so the site carries only the 720p
+copies, the short clips and the posters.)
 
 | Clip | EN | DE |
 |---|---|---|

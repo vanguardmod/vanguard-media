@@ -22,6 +22,10 @@ to the date.
 - `tools/video/`: recipe for the One in the Chamber gameplay video: `trailer_music.py cut --cut oitc` (cut list `CUT_OITC`, EN + DE texts `TEXT_OITC`), `clip_oitcround.py` (bot-only `vg_mode oitc` rounds as a spectator demo; the camera follows the closest bot with a loaded pistol and a killer for 6 s after his kill), `trailer_music_beats_oitc.json`; `render.py --seek S --length L` renders only a window of a demo (a full 1080p render of a long demo is slow); `youtube_art.py` thumbnail entry `oitc-gameplay`.
 - `fun-modes/fun-modes-hns-noclock{,-scoreboard}{,-de}.png`: Hide 'n Seek without a map clock (mod v0.22.0 default `vg_fun_hns_maptime 0`, `vg_fun_hns_maxrounds 8`): the clock counts up and the scoreboard MISSION TIME / EINSATZZEIT shows the time played, EN + DE, same build; INDEX rows added.
 
+### Changed
+
+- Player site (`site/index.html`, `site/de/index.html`, `.github/workflows/pages.yml`): the site stays below the 1 GB limit of a published GitHub Pages site. With the two new videos, all of `videos/` would have been about 1.03 GB. The players now play only the 720p copies (the HD / mobile switch and its script are gone), "Download 1080p" and the fallback links fetch the 1080p file from the repository (`github.com/vanguardmod/vanguard-media/raw/main/videos/...`), and the Pages build copies only the files of `videos/` that the two pages reference (about 425 MB) instead of the whole folder; the existing link check still proves that none is missing. README and `videos/INDEX.md` describe it.
+
 ### Fixed
 
 - `videos/INDEX.md`, `youtube/README.md`: the player-site links still pointed at `vanguardmod.github.io/media/`; they now use the project path `vanguardmod.github.io/vanguard-media/` (the rest of the repository was switched in 21cc296).

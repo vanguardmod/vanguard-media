@@ -55,11 +55,44 @@ jobs:
           set -eu
           mkdir -p _site/videos
           cp -r site/. _site/
-          cp videos/*.mp4 videos/*.png _site/videos/
           # Pages would otherwise run the files through Jekyll's rules
           # (harmless here, but we serve plain files only).
           touch _site/.nojekyll
-          du -sh _site
+
+      # Copy ONLY the files of videos/ that the two pages reference locally,
+      # not the whole folder. Why: a published GitHub Pages site may be at
+      # most 1 GB, and videos/ (all 1080p masters, EN + DE) is larger than
+      # that. The pages play the 720p copies and link the 1080p masters as
+      # downloads from the repository (raw URL), so the site needs only
+      # the 720p copies, the short clips and the posters.
+      # It parses the same attributes as the link check below, so that
+      # check still proves the copy is complete: a reference this step
+      # missed would be reported there as missing.
+      - name: Copy the referenced videos
+        shell: python
+        run: |
+          import os, re, shutil
+          wanted = set()
+          for page in ("_site/index.html", "_site/de/index.html"):
+              html = open(page, encoding="utf-8").read()
+              base = os.path.dirname(page)
+              for ref in re.findall(r'(?:src|poster|href|data-sd|data-hd)="([^"]+)"', html):
+                  if re.match(r"^[a-z]+:", ref) or ref.startswith("#"):
+                      continue
+                  path = os.path.normpath(os.path.join(base, ref.split("#")[0]))
+                  rel = os.path.relpath(path, "_site")
+                  if rel.startswith("videos" + os.sep):
+                      wanted.add(rel)
+          for rel in sorted(wanted):
+              src = rel  # the same path below the repository root
+              if os.path.isfile(src):
+                  shutil.copy2(src, os.path.join("_site", rel))
+          print(f"copied {len(wanted)} referenced files from videos/")
+
+      - name: Site size
+        run: |
+          # Must stay well below the 1 GB Pages limit (see the step above).
+          du -sh _site _site/videos
           ls -l _site _site/de _site/videos
 
       # Every local src/poster/href/data-* path in the pages must exist in the

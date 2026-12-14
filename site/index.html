@@ -264,6 +264,60 @@
     <a href="https://pixabay.com/service/license-summary/">Pixabay Content License</a>.
     Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#one-in-the-chamber-gameplay-video">videos/INDEX.md</a>.
   </p>
+  <h2 id="trickjump">Trickjump gameplay</h2>
+  <p class="lead">The Trickjump mode in one track (1:40.0, footage mod v0.24.1 on oasis):
+    a course with a start zone, checkpoints and a finish, the clock, the speed meter, splits, a new server record, practice with /save, /load and /tjreset, and building a course in game.</p>
+  <!-- Same two-file player as the other gameplay videos (720p on small
+       screens, 1080p elsewhere, toggle below; the shared toggle script
+       finds it through data-for="trickjump-video" - not "trickjump", that is the
+       section anchor, see the note at the script). preload="none": it
+       loads only when started. Added 2026-12-14. -->
+  <video id="trickjump-video" controls playsinline preload="none" poster="videos/trickjump-gameplay.png"
+         data-sd="videos/trickjump-gameplay-720p.mp4" data-hd="videos/trickjump-gameplay.mp4">
+    <source src="videos/trickjump-gameplay-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="videos/trickjump-gameplay.mp4" type="video/mp4">
+    Your browser cannot play this video. <a href="videos/trickjump-gameplay.mp4">Download the MP4</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Quality" data-for="trickjump-video">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobile 720p</button>
+    </span>
+    <a href="videos/trickjump-gameplay.mp4" download>Download 1080p</a>
+    <a href="videos/trickjump-gameplay-720p.mp4" download>Download 720p</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/trickjump-gameplay.mp4">File on GitHub</a>
+  </div>
+  <p class="credit">
+    Music: “Weightless” by wahke (the project owner's own song; he holds the rights).
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#trickjump-gameplay-video">videos/INDEX.md</a>.
+  </p>
+  <h2 id="lms">Last Man Standing gameplay</h2>
+  <p class="lead">The Last Man Standing mode in one track (2:19.8, footage mod v0.24.1, bots on oasis and goldrush):
+    one life, every man for himself, the hurry-up, the last man standing, the team variant with revives and more lives per round.</p>
+  <!-- Same two-file player as the other gameplay videos (720p on small
+       screens, 1080p elsewhere, toggle below; the shared toggle script
+       finds it through data-for="lms-video" - not "lms", that is the
+       section anchor, see the note at the script). preload="none": it
+       loads only when started. Added 2026-12-14. -->
+  <video id="lms-video" controls playsinline preload="none" poster="videos/lms-gameplay.png"
+         data-sd="videos/lms-gameplay-720p.mp4" data-hd="videos/lms-gameplay.mp4">
+    <source src="videos/lms-gameplay-720p.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="videos/lms-gameplay.mp4" type="video/mp4">
+    Your browser cannot play this video. <a href="videos/lms-gameplay.mp4">Download the MP4</a>.
+  </video>
+  <div class="bar">
+    <span class="toggle" role="group" aria-label="Quality" data-for="lms-video">
+      <button type="button" data-q="hd" aria-pressed="false">HD 1080p</button>
+      <button type="button" data-q="sd" aria-pressed="false">Mobile 720p</button>
+    </span>
+    <a href="videos/lms-gameplay.mp4" download>Download 1080p</a>
+    <a href="videos/lms-gameplay-720p.mp4" download>Download 720p</a>
+    <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/lms-gameplay.mp4">File on GitHub</a>
+  </div>
+  <p class="credit">
+    Music: “Last Heartbeat” by wahke (the project owner's own song; he holds the rights).
+    Details: <a href="https://github.com/vanguardmod/vanguard-media/blob/main/videos/INDEX.md#last-man-standing-gameplay-video">videos/INDEX.md</a>.
+  </p>
   <h2 id="feature-clips">Feature clips</h2>
   <p class="lead">Short clips with game sound, recorded with mod v0.19.0 on oasis with bots.
     German versions: <a href="de/" hreflang="de" lang="de">Deutsch</a>.</p>
@@ -315,8 +369,8 @@
 
 <script>
   /* HD / mobile toggles for the players with two files (the music trailer,
-     the Hide 'n Seek, the Zombie, the Gun Game and the One in the Chamber
-     video). Why a script at all: <source media> picks
+     the Hide 'n Seek, the Zombie, the Gun Game, the One in the Chamber,
+     the Trickjump and the Last Man Standing video). Why a script at all: <source media> picks
      the file once by screen width; this lets a phone user switch to 1080p
      on Wi-Fi (or a desktop user to 720p on a slow line). The choice is not
      stored anywhere (no cookies, no localStorage) - it lasts for this page
@@ -325,7 +379,8 @@
      player on the page (added with the Hide 'n Seek video).
      The video ids must differ from the section anchors: "zombie" and
      "gungame" are the <h2> anchors (#zombie, #gungame), so the players
-     are "zombie-video" / "gungame-video" (and "oitc-video" under #oitc). With one id on both,
+     are "zombie-video" / "gungame-video" (and "oitc-video" under #oitc,
+     "trickjump-video" under #trickjump, "lms-video" under #lms). With one id on both,
      getElementById returned the heading and the switch did nothing
      (fixed 2026-12-08). */
   (function () {

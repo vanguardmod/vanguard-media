@@ -72,6 +72,8 @@ file; an HD / mobile switch under the player changes it.
 | Zombie gameplay (cut to the beat; music: Alex Morgan – Gaming Stream (Arcade Session), Pixabay) | [zombie-gameplay.mp4](videos/zombie-gameplay.mp4) (2:07.1) | [zombie-gameplay-de.mp4](videos/zombie-gameplay-de.mp4) (2:07.1) |
 | Gun Game gameplay (cut to the beat; music: ikoliks_aj – Gaming Music, Pixabay) | [gungame-gameplay.mp4](videos/gungame-gameplay.mp4) (2:20.4) | [gungame-gameplay-de.mp4](videos/gungame-gameplay-de.mp4) (2:20.4) |
 | One in the Chamber gameplay (cut to the beat; music: lnplusmusic – Phonk, Pixabay) | [oitc-gameplay.mp4](videos/oitc-gameplay.mp4) (2:01.4) | [oitc-gameplay-de.mp4](videos/oitc-gameplay-de.mp4) (2:01.4) |
+| Trickjump gameplay (cut to the beat; music: wahke – Weightless) | [trickjump-gameplay.mp4](videos/trickjump-gameplay.mp4) (1:40.0) | [trickjump-gameplay-de.mp4](videos/trickjump-gameplay-de.mp4) (1:40.0) |
+| Last Man Standing gameplay (cut to the beat; music: wahke – Last Heartbeat) | [lms-gameplay.mp4](videos/lms-gameplay.mp4) (2:19.8) | [lms-gameplay-de.mp4](videos/lms-gameplay-de.mp4) (2:19.8) |
 | Trailer: hub, Gun Game, trip mine, Hide 'n Seek, chat | [trailer.mp4](videos/trailer.mp4) (80.6 s) | [trailer-de.mp4](videos/trailer-de.mp4) (80.6 s) |
 | Gun Game: step HUD, LAST STEP, round banner | [fun-modes-gun-game.mp4](videos/fun-modes-gun-game.mp4) (25.7 s) | [fun-modes-gun-game-de.mp4](videos/fun-modes-gun-game-de.mp4) (25.6 s) |
 | Trip mine: place, arm with the pliers, a bot trips it | [fun-modes-trip-mine.mp4](videos/fun-modes-trip-mine.mp4) (15.1 s) | [fun-modes-trip-mine-de.mp4](videos/fun-modes-trip-mine-de.mp4) (15.1 s) |
@@ -159,7 +161,12 @@ copies `-720p.mp4`, also on the player site) use the track
 videos `videos/hns-gameplay{,-de}{,-720p}.mp4` use "The Moment of Truth"
 by Elijah K ([Pixabay](https://pixabay.com/music/trap-the-moment-of-truth-hard-trap-beat-x27long-versionx27-639055/)) under the same licence. The Zombie gameplay videos `videos/zombie-gameplay{,-de}{,-720p}.mp4` use "Gaming Stream (Arcade Session)" by Alex Morgan ([Pixabay](https://pixabay.com/music/synthwave-gaming-stream-arcade-session-578484/)), under the same licence. The Gun Game gameplay videos `videos/gungame-gameplay{,-de}{,-720p}.mp4` use "Gaming Music" by ikoliks_aj ([Pixabay](https://pixabay.com/music/video-games-gaming-gaming-music-614619/)), under the same licence. The One in the Chamber gameplay videos `videos/oitc-gameplay{,-de}{,-720p}.mp4` use "Phonk" by lnplusmusic ([Pixabay](https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/)), under the same licence. The notice above covers only our
 own footage and text in these videos, not the music; the tracks themselves
-are not part of this repository.
+are not part of this repository. The Trickjump and Last Man Standing
+gameplay videos `videos/trickjump-gameplay{,-de}{,-720p}.mp4` and
+`videos/lms-gameplay{,-de}{,-720p}.mp4` use the songs "Weightless" and
+"Last Heartbeat" by wahke, the project owner, who holds their rights (all
+rights reserved; no permission to reuse the music is implied). The songs
+are in these videos only, not as separate files.
 
 Game content visible in the screenshots (maps, models, textures, fonts)
 remains the property of its respective owners (id Software / Splash Damage,

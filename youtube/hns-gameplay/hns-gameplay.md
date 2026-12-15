@@ -6,16 +6,7 @@
      trailer_music_beats_hns.json: bar n starts at 0.59 + n x 2.3628 s);
      first at 0:00, at least three, each at least 10 s. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/hns-gameplay.mp4` (1920x1080, 1:32.7, music only) |
-| Thumbnail | [`thumbnails/hns-gameplay.png`](../thumbnails/hns-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 2 of 5 |
+Everything for this upload is in this folder: the video [`hns-gameplay.mp4`](hns-gameplay.mp4) (English, 1080p) and the thumbnail [`hns-gameplay-thumbnail.png`](hns-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (81 characters)
 
@@ -23,7 +14,7 @@
 Hide 'n Seek in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Hide 'n Seek is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. The hiders run off with knives, the seekers wait blind and frozen, then the hunt begins. Survive until the clock runs out and the hiders win.
@@ -66,8 +57,33 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Hide n Seek, Hide and Seek, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, hider cam, prop hunt, retro FPS, objective shooter, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`hns-gameplay.mp4`](hns-gameplay.mp4) (1920x1080, 1:32.7, music only; the same file as `videos/hns-gameplay.mp4`) |
+| Thumbnail | [`hns-gameplay-thumbnail.png`](hns-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 2 of 11 (after the trailer) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:28): "Subscribe"
   and "Next video: Zombie" (or "Playlist: Game modes").
 - Card at 0:33 (hider cam): link to the trailer.
+
+## Chapters
+
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro: the hiders get a head start
+0:10 The seekers wait, then hunt
+0:33 Hider cam and visibility meter
+0:43 A near miss at the window, the finds
+1:13 The hiders survive
+```

@@ -16,30 +16,45 @@ all texts here are English.
 
 ## Contents
 
+<!-- Why one folder per video (owner request 2026-12-15): the owner
+     uploads by hand and wants everything for one upload in one place,
+     to copy from. The <name>.mp4 in each folder is the very same file
+     as videos/<name>.mp4 (same bytes: git stores the content once, so
+     the repository does not grow); the Pages site never copies youtube/
+     (.github/workflows/pages.yml copies only what the pages reference
+     in videos/), so the site stays below its 1 GB limit. -->
+
+One folder per video, `youtube/<name>/`, with everything for its upload:
+
+- `<name>.mp4` - the English 1080p video (the same file as `videos/<name>.mp4`);
+- `<name>-thumbnail.png` - the thumbnail, 1280x720 PNG, under 2 MB;
+- `<name>.md` - the upload text: title, description (chapters included), tags, each in its own block to copy, then the settings, end screen and cards, and the chapters once more to check them.
+
+Download one video straight from GitHub:
+`https://github.com/vanguardmod/vanguard-media/raw/main/youtube/<name>/<name>.mp4`.
+
 | Path | What |
 |---|---|
 | [`channel.md`](channel.md) | Channel name, handle, short and long description, keywords, links |
 | [`channel/avatar.png`](channel/avatar.png) | Channel picture, 800x800 (YouTube shows it as a circle; the logo fits inside it) |
 | [`channel/banner.png`](channel/banner.png) | Channel banner, 2560x1440; logo, name, tagline and address inside the 1546x423 safe area that every device shows |
-| [`videos/trailer.md`](videos/trailer.md) | Music trailer: title, description with chapters, tags, playlist, end screen |
-| [`videos/hns-gameplay.md`](videos/hns-gameplay.md) | Hide 'n Seek gameplay |
-| [`videos/zombie-gameplay.md`](videos/zombie-gameplay.md) | Zombie gameplay |
-| [`videos/gungame-gameplay.md`](videos/gungame-gameplay.md) | Gun Game gameplay |
-| [`videos/oitc-gameplay.md`](videos/oitc-gameplay.md) | One in the Chamber (built-in game mode since mod v0.22.0) |
-| [`videos/trickjump-gameplay.md`](videos/trickjump-gameplay.md) | Trickjump (game mode since mod v0.21.0) |
-| [`videos/lms-gameplay.md`](videos/lms-gameplay.md) | Last Man Standing (game mode since mod v0.21.0) |
-| [`videos/duel-gameplay.md`](videos/duel-gameplay.md) | 1v1 Duel (game mode since mod v0.21.0) |
-| [`videos/juggernaut-gameplay.md`](videos/juggernaut-gameplay.md) | Juggernaut (new in v0.25.0; publish after the v0.25.0 release) |
-| [`videos/blueprint-gameplay.md`](videos/blueprint-gameplay.md) | Blueprint (new in v0.25.0; publish after the v0.25.0 release) |
-| [`videos/freezetag-gameplay.md`](videos/freezetag-gameplay.md) | Freeze Tag (new in v0.25.0; publish after the v0.25.0 release) |
-| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png), [`duel-gameplay`](thumbnails/duel-gameplay.png), [`juggernaut-gameplay`](thumbnails/juggernaut-gameplay.png), [`blueprint-gameplay`](thumbnails/blueprint-gameplay.png), [`freezetag-gameplay`](thumbnails/freezetag-gameplay.png) |
+| [`trailer-music/`](trailer-music/trailer-music.md) | Music trailer: [`trailer-music.mp4`](trailer-music/trailer-music.mp4), [`trailer-music-thumbnail.png`](trailer-music/trailer-music-thumbnail.png), [`trailer-music.md`](trailer-music/trailer-music.md) |
+| [`hns-gameplay/`](hns-gameplay/hns-gameplay.md) | Hide 'n Seek gameplay: [`hns-gameplay.mp4`](hns-gameplay/hns-gameplay.mp4), [`hns-gameplay-thumbnail.png`](hns-gameplay/hns-gameplay-thumbnail.png), [`hns-gameplay.md`](hns-gameplay/hns-gameplay.md) |
+| [`zombie-gameplay/`](zombie-gameplay/zombie-gameplay.md) | Zombie gameplay: [`zombie-gameplay.mp4`](zombie-gameplay/zombie-gameplay.mp4), [`zombie-gameplay-thumbnail.png`](zombie-gameplay/zombie-gameplay-thumbnail.png), [`zombie-gameplay.md`](zombie-gameplay/zombie-gameplay.md) |
+| [`gungame-gameplay/`](gungame-gameplay/gungame-gameplay.md) | Gun Game gameplay: [`gungame-gameplay.mp4`](gungame-gameplay/gungame-gameplay.mp4), [`gungame-gameplay-thumbnail.png`](gungame-gameplay/gungame-gameplay-thumbnail.png), [`gungame-gameplay.md`](gungame-gameplay/gungame-gameplay.md) |
+| [`oitc-gameplay/`](oitc-gameplay/oitc-gameplay.md) | One in the Chamber (built-in game mode since mod v0.22.0): [`oitc-gameplay.mp4`](oitc-gameplay/oitc-gameplay.mp4), [`oitc-gameplay-thumbnail.png`](oitc-gameplay/oitc-gameplay-thumbnail.png), [`oitc-gameplay.md`](oitc-gameplay/oitc-gameplay.md) |
+| [`trickjump-gameplay/`](trickjump-gameplay/trickjump-gameplay.md) | Trickjump (game mode since mod v0.21.0): [`trickjump-gameplay.mp4`](trickjump-gameplay/trickjump-gameplay.mp4), [`trickjump-gameplay-thumbnail.png`](trickjump-gameplay/trickjump-gameplay-thumbnail.png), [`trickjump-gameplay.md`](trickjump-gameplay/trickjump-gameplay.md) |
+| [`lms-gameplay/`](lms-gameplay/lms-gameplay.md) | Last Man Standing (game mode since mod v0.21.0): [`lms-gameplay.mp4`](lms-gameplay/lms-gameplay.mp4), [`lms-gameplay-thumbnail.png`](lms-gameplay/lms-gameplay-thumbnail.png), [`lms-gameplay.md`](lms-gameplay/lms-gameplay.md) |
+| [`duel-gameplay/`](duel-gameplay/duel-gameplay.md) | 1v1 Duel (game mode since mod v0.21.0): [`duel-gameplay.mp4`](duel-gameplay/duel-gameplay.mp4), [`duel-gameplay-thumbnail.png`](duel-gameplay/duel-gameplay-thumbnail.png), [`duel-gameplay.md`](duel-gameplay/duel-gameplay.md) |
+| [`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md) | Juggernaut (new in v0.25.0; publish after the v0.25.0 release): [`juggernaut-gameplay.mp4`](juggernaut-gameplay/juggernaut-gameplay.mp4), [`juggernaut-gameplay-thumbnail.png`](juggernaut-gameplay/juggernaut-gameplay-thumbnail.png), [`juggernaut-gameplay.md`](juggernaut-gameplay/juggernaut-gameplay.md) |
+| [`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md) | Blueprint (new in v0.25.0; publish after the v0.25.0 release): [`blueprint-gameplay.mp4`](blueprint-gameplay/blueprint-gameplay.mp4), [`blueprint-gameplay-thumbnail.png`](blueprint-gameplay/blueprint-gameplay-thumbnail.png), [`blueprint-gameplay.md`](blueprint-gameplay/blueprint-gameplay.md) |
+| [`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md) | Freeze Tag (new in v0.25.0; publish after the v0.25.0 release): [`freezetag-gameplay.mp4`](freezetag-gameplay/freezetag-gameplay.mp4), [`freezetag-gameplay-thumbnail.png`](freezetag-gameplay/freezetag-gameplay-thumbnail.png), [`freezetag-gameplay.md`](freezetag-gameplay/freezetag-gameplay.md) |
 
-The video files themselves are the English 1080p masters in
-[`../videos/`](../videos/INDEX.md): `trailer-music.mp4`,
-`hns-gameplay.mp4`, `zombie-gameplay.mp4`, `gungame-gameplay.mp4`,
-`oitc-gameplay.mp4`, `trickjump-gameplay.mp4`, `lms-gameplay.mp4`,
-`duel-gameplay.mp4`, `juggernaut-gameplay.mp4`, `blueprint-gameplay.mp4`,
-`freezetag-gameplay.mp4` (never the `-de` or `-720p` copies).
+The videos in the folders are the English 1080p masters of
+[`../videos/`](../videos/INDEX.md) (never the `-de` or `-720p` copies,
+which are not in `youtube/`). When a video in `videos/` is replaced,
+copy it into its folder here too (and check with `sha256sum` that both
+are the same).
 
 Thumbnails, banner and avatar are made by
 [`tools/video/youtube_art.py`](../tools/video/youtube_art.py) (MIT) from a
@@ -59,22 +74,22 @@ and the queue line on goldrush; Juggernaut: the flamethrower stream with
 the banner "87 / 100"; Blueprint: the powered-on structure with "THE
 ALLIES WIN THE RACE"; Freeze Tag: the frozen view, the player's own
 frozen body in the frost frame, from the live take - that frame is not
-in the cut video); the PNGs are ready-made in
-`thumbnails/`, see the notes in each video's file.
+in the cut video); the PNGs are ready-made as `<name>-thumbnail.png`
+in each folder, see the notes in each video's file.
 
 ## Upload order
 
-1. Trailer (`trailer-music.mp4`)
-2. Hide 'n Seek (`hns-gameplay.mp4`)
-3. Zombie (`zombie-gameplay.mp4`)
-4. Gun Game (`gungame-gameplay.mp4`)
-5. One in the Chamber (`oitc-gameplay.mp4`)
-6. Trickjump (`trickjump-gameplay.mp4`)
-7. Last Man Standing (`lms-gameplay.mp4`)
-8. 1v1 Duel (`duel-gameplay.mp4`)
-9. Juggernaut (`juggernaut-gameplay.mp4`) - only after the v0.25.0 release
-10. Blueprint (`blueprint-gameplay.mp4`) - only after the v0.25.0 release
-11. Freeze Tag (`freezetag-gameplay.mp4`) - only after the v0.25.0 release
+1. Trailer ([`trailer-music/`](trailer-music/trailer-music.md))
+2. Hide 'n Seek ([`hns-gameplay/`](hns-gameplay/hns-gameplay.md))
+3. Zombie ([`zombie-gameplay/`](zombie-gameplay/zombie-gameplay.md))
+4. Gun Game ([`gungame-gameplay/`](gungame-gameplay/gungame-gameplay.md))
+5. One in the Chamber ([`oitc-gameplay/`](oitc-gameplay/oitc-gameplay.md))
+6. Trickjump ([`trickjump-gameplay/`](trickjump-gameplay/trickjump-gameplay.md))
+7. Last Man Standing ([`lms-gameplay/`](lms-gameplay/lms-gameplay.md))
+8. 1v1 Duel ([`duel-gameplay/`](duel-gameplay/duel-gameplay.md))
+9. Juggernaut ([`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md)) - only after the v0.25.0 release
+10. Blueprint ([`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md)) - only after the v0.25.0 release
+11. Freeze Tag ([`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md)) - only after the v0.25.0 release
 
 Juggernaut, Blueprint and Freeze Tag are new in v0.25.0: their texts say
 "available from v0.25.0", so upload them once v0.25.0 is released.
@@ -119,13 +134,14 @@ Channel address to send to the maintainer afterwards (step 4):
 
 ## 2. Upload checklist (per video)
 
-Open the video's file in [`videos/`](videos/) and copy field by field.
+Open the video's folder `youtube/<name>/` and its `<name>.md`, and copy
+block by block.
 
-- [ ] Upload the **English 1080p master** from `../videos/`.
+- [ ] Upload the **English 1080p video** `<name>.mp4` from the folder.
 - [ ] **Title**: the block under "Title" (under 100 characters).
 - [ ] **Description**: the whole block under "Description" (chapters
       included; YouTube makes the timestamps clickable chapters).
-- [ ] **Thumbnail**: `thumbnails/<name>.png`.
+- [ ] **Thumbnail**: `<name>-thumbnail.png` from the folder.
 - [ ] **Playlist**: as in the table of the file (Trailers / Game modes).
 - [ ] **Audience**: "No, it's not made for kids".
 - [ ] Show more > **Tags**: the block under "Tags".
@@ -160,17 +176,17 @@ the rights (credited on the end card and in the description):
 
 | Video | Track | Pixabay page |
 |---|---|---|
-| Trailer | "Trap Epic" by Anton Vlasov | https://pixabay.com/music/trap-trap-epic-15586/ |
-| Hide 'n Seek | "The Moment of Truth" (Hard Trap Beat, long version) by Elijah K | https://pixabay.com/music/trap-the-moment-of-truth-hard-trap-beat-x27long-versionx27-639055/ |
-| Zombie | "Gaming Stream (Arcade Session)" by Alex Morgan | https://pixabay.com/music/synthwave-gaming-stream-arcade-session-578484/ |
-| Gun Game | "Gaming Music" by ikoliks_aj | https://pixabay.com/music/video-games-gaming-gaming-music-614619/ |
-| One in the Chamber | "Phonk" by lnplusmusic | https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/ |
-| Trickjump | "Weightless" by wahke (own song) | - |
-| Last Man Standing | "Last Heartbeat" by wahke (own song) | - |
-| 1v1 Duel | "High Noon Arena" by wahke (own song) | - |
-| Juggernaut | "Iron Colossus" by wahke (own song) | - |
-| Blueprint | "Forge the Front" by wahke (own song) | - |
-| Freeze Tag | "Thaw the Line" by wahke (own song) | - |
+| [Trailer](trailer-music/trailer-music.md) | "Trap Epic" by Anton Vlasov | https://pixabay.com/music/trap-trap-epic-15586/ |
+| [Hide 'n Seek](hns-gameplay/hns-gameplay.md) | "The Moment of Truth" (Hard Trap Beat, long version) by Elijah K | https://pixabay.com/music/trap-the-moment-of-truth-hard-trap-beat-x27long-versionx27-639055/ |
+| [Zombie](zombie-gameplay/zombie-gameplay.md) | "Gaming Stream (Arcade Session)" by Alex Morgan | https://pixabay.com/music/synthwave-gaming-stream-arcade-session-578484/ |
+| [Gun Game](gungame-gameplay/gungame-gameplay.md) | "Gaming Music" by ikoliks_aj | https://pixabay.com/music/video-games-gaming-gaming-music-614619/ |
+| [One in the Chamber](oitc-gameplay/oitc-gameplay.md) | "Phonk" by lnplusmusic | https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/ |
+| [Trickjump](trickjump-gameplay/trickjump-gameplay.md) | "Weightless" by wahke (own song) | - |
+| [Last Man Standing](lms-gameplay/lms-gameplay.md) | "Last Heartbeat" by wahke (own song) | - |
+| [1v1 Duel](duel-gameplay/duel-gameplay.md) | "High Noon Arena" by wahke (own song) | - |
+| [Juggernaut](juggernaut-gameplay/juggernaut-gameplay.md) | "Iron Colossus" by wahke (own song) | - |
+| [Blueprint](blueprint-gameplay/blueprint-gameplay.md) | "Forge the Front" by wahke (own song) | - |
+| [Freeze Tag](freezetag-gameplay/freezetag-gameplay.md) | "Thaw the Line" by wahke (own song) | - |
 
 Some Pixabay tracks are also registered with Content ID by third
 parties, so a **copyright claim** can appear in the "Checks" step or

@@ -10,16 +10,7 @@
      Since mod v0.22.0 One in the Chamber is a built-in mode
      (`vg_mode oitc`); the Lua example is the team edition `oitc-teams`. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/oitc-gameplay.mp4` (1920x1080, 2:01.4, music only) |
-| Thumbnail | [`thumbnails/oitc-gameplay.png`](../thumbnails/oitc-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 5 of 5 (after Gun Game) |
+Everything for this upload is in this folder: the video [`oitc-gameplay.mp4`](oitc-gameplay.mp4) (English, 1080p) and the thumbnail [`oitc-gameplay-thumbnail.png`](oitc-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (87 characters)
 
@@ -27,7 +18,7 @@
 One in the Chamber in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 One in the Chamber is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. Free-for-all: a knife and a pistol with one bullet, a pistol hit kills, a kill gives the bullet back, three lives per round, the last one standing wins.
@@ -73,8 +64,33 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, One in the Chamber, OITC, one bullet, free-for-all, pistol, knife, last man standing, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`oitc-gameplay.mp4`](oitc-gameplay.mp4) (1920x1080, 2:01.4, music only; the same file as `videos/oitc-gameplay.mp4`) |
+| Thumbnail | [`oitc-gameplay-thumbnail.png`](oitc-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 5 of 11 (after Gun Game) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:54): "Subscribe"
   and "Playlist: Game modes" (or the trailer).
 - Card at 0:57 (hurry up): link to the Gun Game video.
+
+## Chapters
+
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro and the rules
+0:13 One hit, one kill
+0:57 Hurry up
+1:08 Three lives
+1:41 Last one standing
+```

@@ -191,7 +191,7 @@ $PY encode.py $(cat parts.txt) out/hns --sheet out/hns-check.png
 | `clip_oitcround.py` | Raw footage for the One in the Chamber video: bot-only One in the Chamber rounds (`vg_mode oitc`, 3 lives, one bullet, pistol + knife) as a demo; VGTester spectates and follows the closest bot with a loaded pistol, a killer for a few seconds after his kill (streaks) |
 | `trailer_music_beats_oitc.json` | `analyse` of the One in the Chamber video's track (numbers only) |
 | `clip_battle.py` | Raw footage for the music trailer: a bot-only Gun Game round (12 Omni-bots, explosive ladder), VGTester spectates and follows one bot after another; `--map` for other stock maps |
-| `youtube_art.py` | The YouTube package images in `youtube/`: one thumbnail per English video (a checked still, the logo, Liberation Sans Bold, OFL), the channel banner (2560x1440, content in the 1546x423 safe area) and the avatar (800x800); `--vanguard <checkout> --media <this repo>`, see [`youtube/README.md`](../../youtube/README.md) |
+| `youtube_art.py` | The YouTube package images in `youtube/`: one thumbnail per English video (`youtube/<name>/<name>-thumbnail.png`) (a checked still, the logo, Liberation Sans Bold, OFL), the channel banner (2560x1440, content in the 1546x423 safe area) and the avatar (800x800); `--vanguard <checkout> --media <this repo>`, see [`youtube/README.md`](../../youtube/README.md) |
 
 ## Trailer
 

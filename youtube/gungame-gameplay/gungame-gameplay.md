@@ -6,16 +6,7 @@
      trailer_music_beats_gungame.json: bar n starts at 1.18 + n x 2.3999 s);
      first at 0:00, at least three, each at least 10 s. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/gungame-gameplay.mp4` (1920x1080, 2:20.4, music only) |
-| Thumbnail | [`thumbnails/gungame-gameplay.png`](../thumbnails/gungame-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 4 of 5 |
+Everything for this upload is in this folder: the video [`gungame-gameplay.mp4`](gungame-gameplay.mp4) (English, 1080p) and the thumbnail [`gungame-gameplay-thumbnail.png`](gungame-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (77 characters)
 
@@ -23,7 +14,7 @@
 Gun Game in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Gun Game is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. One kill, next weapon: climb a ladder of ten weapons - SMGs, MG, Panzerfaust, flamethrower, rifle grenade, akimbo pistols - and the first to land a knife kill on the last step wins the round.
@@ -68,8 +59,34 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Gun Game, Arms Race, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, weapon ladder, knife kill, retro FPS, objective shooter, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`gungame-gameplay.mp4`](gungame-gameplay.mp4) (1920x1080, 2:20.4, music only; the same file as `videos/gungame-gameplay.mp4`) |
+| Thumbnail | [`gungame-gameplay-thumbnail.png`](gungame-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 4 of 11 (after Zombie) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 2:13): "Subscribe"
   and "Playlist: Game modes" (or the trailer).
 - Card at 1:37 (last step): link to the Zombie video.
+
+## Chapters
+
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro
+0:10 One kill, next weapon
+0:20 Climbing the ladder
+0:58 The middle of the ladder: dusk and snow
+1:37 Last step: the knife
+1:54 First through the ladder
+```

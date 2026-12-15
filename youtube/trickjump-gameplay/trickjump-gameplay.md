@@ -12,16 +12,7 @@
      Trickjump is a stable mode (since mod v0.21.0); the footage is from
      the public v0.24.1 release. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/trickjump-gameplay.mp4` (1920x1080, 1:40.0, music only) |
-| Thumbnail | [`thumbnails/trickjump-gameplay.png`](../thumbnails/trickjump-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 6 of 7 (after One in the Chamber, before Last Man Standing) |
+Everything for this upload is in this folder: the video [`trickjump-gameplay.mp4`](trickjump-gameplay.mp4) (English, 1080p) and the thumbnail [`trickjump-gameplay-thumbnail.png`](trickjump-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (78 characters)
 
@@ -29,7 +20,7 @@
 Trickjump in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Trickjump is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. A timed course on a stock map: leave the start zone and the clock runs, pass the checkpoints in order, cross the finish - and chase your personal best and the server record. Nobody can hurt anybody; it is just you, the map and the clock.
@@ -76,15 +67,42 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Trickjump, trick jump, trickjumping, speedrun, timer, checkpoints, server record, movement, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`trickjump-gameplay.mp4`](trickjump-gameplay.mp4) (1920x1080, 1:40.0, music only; the same file as `videos/trickjump-gameplay.mp4`) |
+| Thumbnail | [`trickjump-gameplay-thumbnail.png`](trickjump-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 6 of 11 (after One in the Chamber) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:34): "Subscribe"
   and "Playlist: Game modes" (or the trailer).
 - Card at 0:39 (practice): link to the One in the Chamber video.
 
-## Thumbnail
+## Chapters
 
-`thumbnails/trickjump-gameplay.png`, 1280x720, made with
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro and the course
+0:15 Speed meter and splits
+0:28 New personal best, new server record
+0:39 Practice: /save, /load and /tjreset
+0:52 Nobody gets hurt, endless sprint
+1:02 Build your own course
+1:14 The record run
+```
+
+## Thumbnail (how it was made)
+
+`trickjump-gameplay-thumbnail.png`, 1280x720, made with
 `tools/video/youtube_art.py` (the same look as the other thumbnails):
 still from the English RENDER of the record run in third person
 (tj-runB3p-en.mkv at 9.82 s), the split line "CP 3/3 -1.380 PB" above

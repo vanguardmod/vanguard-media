@@ -122,6 +122,49 @@ Deutsch. Musik: "Frontline Rising" von wahke (eigener Song des
 Projektinhabers). `-720p` = kleinere Kopie fürs Handy. Abspielen im
 Browser: <https://vanguardmod.github.io/vanguard-media/de/#trailer-frontline>.
 
+## Cinematic trailer Last Light Over Oasis
+
+A cinematic trailer, cut to "Last Light Over Oasis" by wahke: slow-motion
+shots of all ten game modes and the classic objective game, English text
+cards ("ONE MOD." / "TEN WAYS TO FIGHT." …), two drops, end card with
+vanguardmod.com and the music credit. No version number on screen
+(owner decision: the trailer is timeless). One cut only: the cards are
+English and the same file serves English and German visitors (owner
+decision 2026-12-15). It is the full-screen intro trailer of
+vanguardmod.com (the website fetches it at deploy time, pinned by
+sha256).
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `trailer-cinematic.mp4` (**release asset**, not in git) | the trailer as above, web encode of the 1080p50 master | 2:54.4, 132.6 MB, 1920x1080, 50 fps | x264 High, CRF 22 capped at 7 Mbit/s (buffer 14 Mbit), GOP 2 s, AAC 192 kbit/s, `+faststart`, metadata stripped | music only |
+| `trailer-cinematic.png` | poster: the opening shot, the oasis village at dawn (no HUD, no text, no names) | 1920x1080, 0.9 MB | frame at 0:03.0 of the master, 256-colour palette (dithered) | – |
+
+**Why a release asset:** GitHub refuses files over 100 MB in git, and
+the 1080p50 web encode is 132.6 MB. The video is therefore an asset of
+the release
+[`trailer-cinematic-1`](https://github.com/vanguardmod/vanguard-media/releases/tag/trailer-cinematic-1)
+of this repository: <https://github.com/vanguardmod/vanguard-media/releases/download/trailer-cinematic-1/trailer-cinematic.mp4>.
+SHA-256 `2ec662e975c617abea25801e3fd04d091acfb0a6f981b5f0bdea656bde02a1a1`.
+A new encode gets a new release tag (`trailer-cinematic-2`, …); the
+asset of an existing tag is never replaced, because the website pins it
+by hash.
+
+Footage: in-game recordings with Omni-Bots only, rendered at a high
+frame rate for the slow motion; text cards, logo and end card added in
+the edit. The poster frame was checked at full size.
+
+**Music:** "Last Light Over Oasis" by wahke, the project owner, who
+holds the rights; credited on the end card ("Music: wahke – Last Light
+Over Oasis"). The song is in this video only, not as a separate file.
+
+**Deutsch:** Ein Kino-Trailer im Takt von "Last Light Over Oasis" von
+wahke (eigener Song des Projektinhabers): Zeitlupen-Szenen aus allen
+zehn Spielmodi, englische Texttafeln, Endtafel mit vanguardmod.com und
+dem Musik-Credit; eine Fassung für Englisch und Deutsch. Er ist der
+Vollbild-Intro-Trailer von vanguardmod.com. Das Video ist größer als
+100 MB und liegt deshalb nicht im Git, sondern als Release-Asset
+(`trailer-cinematic-1`, Link oben); das Poster liegt hier.
+
 ## Hide 'n Seek gameplay video
 
 | File | Shows | Length / size | Recipe | Music |

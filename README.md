@@ -82,6 +82,7 @@ copies, the short clips and the posters.)
 | Blueprint gameplay, new in v0.25.0 (cut to the beat; music: wahke – Forge the Front) | [blueprint-gameplay.mp4](videos/blueprint-gameplay.mp4) (1:25.0) | [blueprint-gameplay-de.mp4](videos/blueprint-gameplay-de.mp4) (1:25.0) |
 | Freeze Tag gameplay, new in v0.25.0 (cut to the beat; music: wahke – Thaw the Line) | [freezetag-gameplay.mp4](videos/freezetag-gameplay.mp4) (1:55.9) | [freezetag-gameplay-de.mp4](videos/freezetag-gameplay-de.mp4) (1:55.9) |
 | Game modes trailer "Frontline Rising": all ten game modes (cut to the beat; music: wahke – Frontline Rising) | [trailer-frontline.mp4](videos/trailer-frontline.mp4) (3:09.6) | [trailer-frontline-de.mp4](videos/trailer-frontline-de.mp4) (3:09.6) |
+| Cinematic trailer (music: wahke – Last Light Over Oasis); one cut with English cards for both languages, the intro trailer of vanguardmod.com; 132.6 MB, so a release asset, not in git ([details](videos/INDEX.md#cinematic-trailer-last-light-over-oasis)) | [trailer-cinematic.mp4](https://github.com/vanguardmod/vanguard-media/releases/download/trailer-cinematic-1/trailer-cinematic.mp4) (2:54.4) | same file |
 | Trailer: hub, Gun Game, trip mine, Hide 'n Seek, chat | [trailer.mp4](videos/trailer.mp4) (80.6 s) | [trailer-de.mp4](videos/trailer-de.mp4) (80.6 s) |
 | Gun Game: step HUD, LAST STEP, round banner | [fun-modes-gun-game.mp4](videos/fun-modes-gun-game.mp4) (25.7 s) | [fun-modes-gun-game-de.mp4](videos/fun-modes-gun-game-de.mp4) (25.6 s) |
 | Trip mine: place, arm with the pliers, a bot trips it | [fun-modes-trip-mine.mp4](videos/fun-modes-trip-mine.mp4) (15.1 s) | [fun-modes-trip-mine-de.mp4](videos/fun-modes-trip-mine-de.mp4) (15.1 s) |
@@ -99,7 +100,7 @@ encode, check sheet, trailer) is in [`tools/video/`](tools/video/README.md).
 Musik-Trailer im Takt der Musik (Musik: Anton Vlasov – Trap Epic, Pixabay; Mod
 v0.19.0) und ein Verstecken-Gameplay-Video (Hide 'n Seek, Musik: Elijah K – The
 Moment of Truth, Pixabay; Mod v0.19.1) und ein Zombie-Gameplay-Video (Musik: Alex Morgan – Gaming Stream (Arcade Session), Pixabay; Mod v0.20.0) und ein Gun-Game-Gameplay-Video (Musik: ikoliks_aj – Gaming Music, Pixabay; Mod v0.20.1) und ein One-in-the-Chamber-Gameplay-Video (Musik: lnplusmusic – Phonk, Pixabay; Mod v0.22.0, mit deutschem Spiel-HUD) und Gameplay-Videos zu Trickjump, Last Man Standing und 1v1 Duell (Musik: wahke – Weightless, Last Heartbeat und High Noon Arena, eigene Songs des Projektinhabers; Mod v0.24.1, mit deutschem Spiel-HUD) und zu den neuen Modi von v0.25.0, Juggernaut, Blueprint und Freeze Tag (Musik: wahke – Iron Colossus, Forge the Front und Thaw the Line; verfügbar ab v0.25.0) und ein Trailer mit allen zehn Spielmodi (Musik: wahke – Frontline Rising), jeweils englisch und deutsch (das deutsche Menü-Video ohne die
-Abstimmungsseite). Wie sie entstehen: [`tools/video/`](tools/video/README.md).
+Abstimmungsseite). Dazu der Kino-Trailer (Musik: wahke – Last Light Over Oasis; eine Fassung mit englischen Texttafeln für beide Sprachen, Intro-Trailer von vanguardmod.com), der wegen seiner Größe (über 100 MB) als Release-Asset bereitliegt, nicht im Git. Wie sie entstehen: [`tools/video/`](tools/video/README.md).
 Im Browser ansehen (auch auf dem Handy): <https://vanguardmod.github.io/vanguard-media/de/>
 – die Seite spielt die 720p-Kopien, „1080p herunterladen“ lädt die 1080p-Datei aus diesem Repository.
 
@@ -177,7 +178,7 @@ are not part of this repository. The Trickjump, Last Man Standing and
 "Last Heartbeat" and "High Noon Arena" by wahke, and the Juggernaut,
 Blueprint and Freeze Tag gameplay videos
 `videos/{juggernaut,blueprint,freezetag}-gameplay{,-de}{,-720p}.mp4` use
-"Iron Colossus", "Forge the Front" and "Thaw the Line", and the game modes trailer `videos/trailer-frontline{,-de}{,-720p}.mp4` uses "Frontline Rising", and the vertical clips in `social/` use these songs too, all by wahke, the project owner, who holds their rights (all
+"Iron Colossus", "Forge the Front" and "Thaw the Line", and the game modes trailer `videos/trailer-frontline{,-de}{,-720p}.mp4` uses "Frontline Rising", and the cinematic trailer `trailer-cinematic.mp4` (release asset, see `videos/INDEX.md`) uses "Last Light Over Oasis", and the vertical clips in `social/` use these songs too, all by wahke, the project owner, who holds their rights (all
 rights reserved; no permission to reuse the music is implied). The songs
 are in these videos only, not as separate files.
 

@@ -136,18 +136,21 @@ sha256).
 
 | File | Shows | Length / size | Recipe | Music |
 |---|---|---|---|---|
-| `trailer-cinematic.mp4` (**release asset**, not in git) | the trailer as above, web encode of the 1080p50 master | 2:54.4, 132.6 MB, 1920x1080, 50 fps | x264 High, CRF 22 capped at 7 Mbit/s (buffer 14 Mbit), GOP 2 s, AAC 192 kbit/s, `+faststart`, metadata stripped | music only |
+| `trailer-cinematic.mp4` (**release asset**, not in git) | the trailer as above, web encode of the 1080p50 master | 2:54.4, 92.4 MB, 1920x1080, 50 fps | x264 High, two passes at 4000 kbit/s (peaks up to 7 Mbit/s, buffer 14 Mbit), GOP 2 s, AAC 192 kbit/s, `+faststart`, metadata stripped | music only |
 | `trailer-cinematic.png` | poster: the opening shot, the oasis village at dawn (no HUD, no text, no names) | 1920x1080, 0.9 MB | frame at 0:03.0 of the master, 256-colour palette (dithered) | – |
 
-**Why a release asset:** GitHub refuses files over 100 MB in git, and
-the 1080p50 web encode is 132.6 MB. The video is therefore an asset of
-the release
-[`trailer-cinematic-1`](https://github.com/vanguardmod/vanguard-media/releases/tag/trailer-cinematic-1)
-of this repository: <https://github.com/vanguardmod/vanguard-media/releases/download/trailer-cinematic-1/trailer-cinematic.mp4>.
-SHA-256 `2ec662e975c617abea25801e3fd04d091acfb0a6f981b5f0bdea656bde02a1a1`.
-A new encode gets a new release tag (`trailer-cinematic-2`, …); the
-asset of an existing tag is never replaced, because the website pins it
-by hash.
+**Why a release asset:** the full-length 1080p50 trailer is too big to
+keep comfortably in git (GitHub warns above 50 MB and refuses files over
+100 MB). The video is therefore an asset of the release
+[`trailer-cinematic-2`](https://github.com/vanguardmod/vanguard-media/releases/tag/trailer-cinematic-2)
+of this repository: <https://github.com/vanguardmod/vanguard-media/releases/download/trailer-cinematic-2/trailer-cinematic.mp4>.
+SHA-256 `0d86a6f75627046f2d77127f1d9ba03efb340ecf9ee7c79b8e70d70847b1c751`.
+It is kept below 100 MB on purpose: the website commits the file to its
+deploy branch, and GitHub refuses a push with a file over 100 MB there.
+The first encode, release `trailer-cinematic-1` (CRF 22, 132.6 MB), was
+too big for that and is superseded; nothing uses it. A new encode gets a
+new release tag (`trailer-cinematic-3`, …); the asset of an existing tag
+is never replaced, because the website pins it by hash.
 
 Footage: in-game recordings with Omni-Bots only, rendered at a high
 frame rate for the slow motion; text cards, logo and end card added in
@@ -163,7 +166,7 @@ zehn Spielmodi, englische Texttafeln, Endtafel mit vanguardmod.com und
 dem Musik-Credit; eine Fassung für Englisch und Deutsch. Er ist der
 Vollbild-Intro-Trailer von vanguardmod.com. Das Video ist größer als
 100 MB und liegt deshalb nicht im Git, sondern als Release-Asset
-(`trailer-cinematic-1`, Link oben); das Poster liegt hier.
+(`trailer-cinematic-2`, Link oben); das Poster liegt hier.
 
 ## Hide 'n Seek gameplay video
 

@@ -12,7 +12,7 @@ so the book stays buildable from one repo.
 | Folder | Contents |
 |---|---|
 | `hitboxes/` | Hitbox visualisation (stand / crouch / prone, head / body / legs), bullet traces |
-| `fun-modes/` | Fun-mode features (throwing knives, double jump, weapon wars, …) and game modes (Hide 'n Seek, Gun Game, Zombie, Trickjump, Last Man Standing, 1v1 Duel, One in the Chamber, Lua modes) |
+| `fun-modes/` | Fun-mode features (throwing knives, double jump, weapon wars, …) and game modes (Hide 'n Seek, Gun Game, Zombie, Trickjump, Last Man Standing, 1v1 Duel, One in the Chamber, Juggernaut, Freeze Tag, Blueprint, Lua modes) |
 | `cup/` | Competitive (cup) features: knife round and map veto (v0.24.0), English and German |
 | `menus/` | In-game menus (main menu, changelog, admin menu, …) |
 | `chat/` | The configurable in-game chat (v0.19.0): looks A / B / C / classic and the typing view, English and German |

@@ -25,6 +25,7 @@ so the book stays buildable from one repo.
 | `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/vanguard-media/> (EN) and [`/de/`](https://vanguardmod.github.io/vanguard-media/de/) (DE): music trailer, the game modes trailer "Frontline Rising" and the Hide 'n Seek, Zombie, Gun Game, One in the Chamber, Trickjump, Last Man Standing, 1v1 Duel, Juggernaut, Blueprint and Freeze Tag gameplay videos (the last three are new in v0.25.0; the site plays their 720p copies; the 1080p files are download links into this repository), and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies in at build time only the files of `videos/` that the pages reference (a Pages site may be at most 1 GB). No external requests, cookies or trackers |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
 | `youtube/` | YouTube upload package (English only): one folder per video, `youtube/<name>/` with the English 1080p video `<name>.mp4` (the same file as `videos/<name>.mp4`), the thumbnail `<name>-thumbnail.png` (1280x720) and the upload text `<name>.md` (paste-ready title, description with chapters, tags); channel banner and avatar, channel texts and the owner's upload checklist; own [`README.md`](youtube/README.md). Images made by `tools/video/youtube_art.py` |
+| `social/` | Vertical clips (9:16, 1080x1920, 20-30 s, music only) of the game modes for TikTok, Instagram Reels and YouTube Shorts: one folder per clip, `social/<clip>/`, with the video, a cover image, a poster and `<clip>.md` (paste-ready post texts for the three platforms and the posting settings); music by wahke (the project owner's own songs, rights with him); not on the Pages site; own [`README.md`](social/README.md) with the clip list and a posting order |
 | `tools/` | Asset guide for model, texture and sound makers, plus our check scripts `md3check.py`, `tgacheck.py`, `wavcheck.py` (MIT); see below. `tools/video/`: the video pipeline that makes the clips in `videos/` (MIT) |
 
 ## Conventions
@@ -176,7 +177,7 @@ are not part of this repository. The Trickjump, Last Man Standing and
 "Last Heartbeat" and "High Noon Arena" by wahke, and the Juggernaut,
 Blueprint and Freeze Tag gameplay videos
 `videos/{juggernaut,blueprint,freezetag}-gameplay{,-de}{,-720p}.mp4` use
-"Iron Colossus", "Forge the Front" and "Thaw the Line", and the game modes trailer `videos/trailer-frontline{,-de}{,-720p}.mp4` uses "Frontline Rising", all by wahke, the project owner, who holds their rights (all
+"Iron Colossus", "Forge the Front" and "Thaw the Line", and the game modes trailer `videos/trailer-frontline{,-de}{,-720p}.mp4` uses "Frontline Rising", and the vertical clips in `social/` use these songs too, all by wahke, the project owner, who holds their rights (all
 rights reserved; no permission to reuse the music is implied). The songs
 are in these videos only, not as separate files.
 

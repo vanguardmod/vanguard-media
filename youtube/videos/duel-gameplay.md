@@ -23,7 +23,7 @@
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 8 of 8 (after Last Man Standing) |
+| Upload order | 8 of 11 (after Last Man Standing, before Juggernaut) |
 
 ## Title (77 characters)
 

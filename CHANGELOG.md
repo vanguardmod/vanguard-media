@@ -34,6 +34,7 @@ to the date.
 
 ### Fixed
 
+- `README.md`: the `website/` layout row no longer says "every public page" (part of the page shots were removed on 2026-12-13). `hitboxes/INDEX.md`: a note that the debug overlays used for the hitbox shots are not in release builds since mod v0.25.0; the shots stay as an illustration.
 - `videos/INDEX.md`, `youtube/README.md`: the player-site links still pointed at `vanguardmod.github.io/media/`; they now use the project path `vanguardmod.github.io/vanguard-media/` (the rest of the repository was switched in 21cc296).
 
 ### Removed

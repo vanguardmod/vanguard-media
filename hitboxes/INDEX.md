@@ -1,5 +1,11 @@
 # hitboxes
 
+The region overlays in these shots came from the mod's debug switches
+(`vanguard_dev`, `vanguard_hitbox_debug`, `cg_vanguardDevMultibox`,
+`cg_vanguardDevHitboxes`, listed in the Cvars column). Release builds no
+longer contain them since mod v0.25.0 ("dev functions removed"); the
+shots stay as an illustration of the hitbox regions.
+
 | File | Shows | Mod version | Map | Cvars | Date |
 |---|---|---|---|---|---|
 | hitboxes-bullet-traces.png | `cg_debugBullets` traces (three bursts at head, chest and legs height) ending in the regions of a standing bot | v0.9.0-12-g44f5027 + PR #49 | oasis (devmap) | `cg_debugBullets 1`, `cg_railTrailTime 15000`, `g_debugBullets 1`, `g_speed 0` (bot frozen at the Allied spawn); fired from `setviewpos 880 2184 -500 {0,6,14} 180 0 0`, then `cg_thirdperson 2`, `cg_thirdPersonRange 140`, `cg_thirdPersonAngle 300` | 2026-12-05 |

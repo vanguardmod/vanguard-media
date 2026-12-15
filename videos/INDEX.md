@@ -353,6 +353,43 @@ Runde. Die deutsche Fassung zeigt auch das Spiel-HUD auf Deutsch. Musik:
 kleinere Kopie fürs Handy. Abspielen im Browser:
 <https://vanguardmod.github.io/vanguard-media/de/#lms>.
 
+## 1v1 Duel gameplay video
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `duel-gameplay.mp4` | The 1v1 Duel mode cut to the beat (140.0 BPM; every cut on a bar): title card, the countdown "<a> vs <b>" ("ONE ON ONE"), both duelists hunting each other ("FACE TO FACE"), "FIGHT in 1" ("FIGHT!"), the same loadout for both ("SAME WEAPONS"), a kill and the round banner "... WINS THE ROUND" ("LAST ONE STANDING"), a round that the round clock decides on health ("THE ROUND CLOCK"), the queue line "next: ..." under the round line ("THE QUEUE"), the 4 : 4 match point and the deciding kill with "... WINS THE DUEL", the winner against the next bot from the queue ("WINNER STAYS"), a montage ("BOTS DUEL TOO"), end card with vanguardmod.com and the music credit. With HUD (the round line and the queue line are the subject); goldrush and radar, bots only | 1:52.4 (the song's length), 40.0 MB, 1920x1080 | `trailer_music.py cut --cut duel` (cut list `CUT_DUEL`); footage: two bot takes (goldrush: 2 duels, 15 rounds; radar: 1 duel, 6 rounds) as spectator demos, rendered frame-exact with the HUD (`render.py`). The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `duel-gameplay-de.mp4` | the same with German cards and captions (EINER GEGEN EINEN / AUGE IN AUGE / KAMPF! / GLEICHE WAFFEN / WER STEHEN BLEIBT / DIE RUNDENUHR / DIE WARTESCHLANGE / DER SIEGER BLEIBT / AUCH BOTS DUELLIEREN) and the German HUD from the same demos ("GEWINNT DIE RUNDE", "wer zuerst 5 hat"); every piece shows the same game moment as in the EN video | 1:52.4, 40.0 MB, 1920x1080 | `trailer_music.py cut --cut duel --lang de` | music only |
+| `duel-gameplay-720p.mp4` | 720p copy of `duel-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:52.4, 22.7 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `duel-gameplay-de-720p.mp4` | 720p copy of `duel-gameplay-de.mp4` | 1:52.4, 22.7 MB, 1280x720 | as above | music only |
+
+Footage: mod v0.24.1 (the public release, no DEVELOPMENT BUILD tag),
+recorded on the video rig with Omni-bots and a spectator only:
+`vg_mode duel`, first to 5 round wins, SMG loadout, the winner stays.
+Two bots duel, the others wait in the queue; the spectator camera follows
+one duelist per round, the other one in the next round, so both sides of
+the fight are in the footage. Everything is the bots' own play, nothing
+staged. The DE renders run 0.2 s (goldrush) and -0.03 s (radar) apart
+from the EN renders (measured per take with `align.py`); the cut corrects
+that, so every DE piece starts on the same game moment as its EN piece.
+Checks, EN and DE: every frame (frame difference; the unplanned jumps
+left are muzzle flashes and the switch after a duelist dies), a contact
+sheet of every piece, a sheet of the text areas once per second: no
+console, menus, cursor, chat caret, DEVELOPMENT BUILD tag, admin lines or
+debug text; only bot names and the mode's own lines.
+
+**Music:** "High Noon Arena" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – High Noon Arena"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus 1v1 Duell im Takt der Musik (EN/DE, 1:52.4,
+Mod v0.24.1, nur Bots): zwei Spieler kämpfen, alle anderen warten in der
+Warteschlange; Countdown, gleiche Waffen, wer stehen bleibt, gewinnt die
+Runde, wer zuerst 5 hat, gewinnt das Duell, und der Sieger bleibt für den
+Nächsten. Die deutsche Fassung zeigt auch das Spiel-HUD auf Deutsch.
+Musik: "High Noon Arena" von wahke (eigener Song des Projektinhabers).
+`-720p` = kleinere Kopie fürs Handy. Abspielen im Browser:
+<https://vanguardmod.github.io/vanguard-media/de/#duel>.
+
 Not shown: the INTERNET tab of the browser (third-party servers). The
 browser shows the ET: Legacy master's MOTD line ("*** 2.86.2
 Released! ***") at the top; it is engine text, not ours.

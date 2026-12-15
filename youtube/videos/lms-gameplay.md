@@ -21,7 +21,7 @@
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 7 of 7 (after Trickjump) |
+| Upload order | 7 of 8 (after Trickjump, before 1v1 Duel) |
 
 ## Title (86 characters)
 

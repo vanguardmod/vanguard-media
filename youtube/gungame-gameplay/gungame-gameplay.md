@@ -70,7 +70,7 @@ VanguardMod, Gun Game, Arms Race, Wolfenstein Enemy Territory, Enemy Territory, 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 4 of 11 (after Zombie) |
+| Upload order | 4 of 12 (after Zombie) |
 
 ## End screen and cards
 

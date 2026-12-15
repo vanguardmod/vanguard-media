@@ -69,7 +69,7 @@ VanguardMod, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 1 of 11 |
+| Upload order | 1 of 12 |
 
 ## End screen and cards
 

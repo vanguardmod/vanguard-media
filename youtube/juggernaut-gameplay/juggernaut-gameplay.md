@@ -79,7 +79,7 @@ VanguardMod, Juggernaut, flamethrower, free for all, FFA, king of the hill, boss
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 9 of 11 (after 1v1 Duel) |
+| Upload order | 9 of 12 (after 1v1 Duel) |
 | Publish | only after the v0.25.0 release (available from v0.25.0) |
 
 ## End screen and cards

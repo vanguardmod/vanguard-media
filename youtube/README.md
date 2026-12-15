@@ -49,6 +49,7 @@ Download one video straight from GitHub:
 | [`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md) | Juggernaut (new in v0.25.0; publish after the v0.25.0 release): [`juggernaut-gameplay.mp4`](juggernaut-gameplay/juggernaut-gameplay.mp4), [`juggernaut-gameplay-thumbnail.png`](juggernaut-gameplay/juggernaut-gameplay-thumbnail.png), [`juggernaut-gameplay.md`](juggernaut-gameplay/juggernaut-gameplay.md) |
 | [`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md) | Blueprint (new in v0.25.0; publish after the v0.25.0 release): [`blueprint-gameplay.mp4`](blueprint-gameplay/blueprint-gameplay.mp4), [`blueprint-gameplay-thumbnail.png`](blueprint-gameplay/blueprint-gameplay-thumbnail.png), [`blueprint-gameplay.md`](blueprint-gameplay/blueprint-gameplay.md) |
 | [`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md) | Freeze Tag (new in v0.25.0; publish after the v0.25.0 release): [`freezetag-gameplay.mp4`](freezetag-gameplay/freezetag-gameplay.mp4), [`freezetag-gameplay-thumbnail.png`](freezetag-gameplay/freezetag-gameplay-thumbnail.png), [`freezetag-gameplay.md`](freezetag-gameplay/freezetag-gameplay.md) |
+| [`trailer-frontline/`](trailer-frontline/trailer-frontline.md) | Game modes trailer "Frontline Rising" (all ten game modes; suggested channel trailer): [`trailer-frontline.mp4`](trailer-frontline/trailer-frontline.mp4), [`trailer-frontline-thumbnail.png`](trailer-frontline/trailer-frontline-thumbnail.png), [`trailer-frontline.md`](trailer-frontline/trailer-frontline.md) |
 
 The videos in the folders are the English 1080p masters of
 [`../videos/`](../videos/INDEX.md) (never the `-de` or `-720p` copies,
@@ -76,6 +77,9 @@ ALLIES WIN THE RACE"; Freeze Tag: the frozen view, the player's own
 frozen body in the frost frame, from the live take - that frame is not
 in the cut video); the PNGs are ready-made as `<name>-thumbnail.png`
 in each folder, see the notes in each video's file.
+The game modes trailer's thumbnail was made in the same look from a
+Juggernaut still of the goldrush take (bot names only, no version
+number), not by `youtube_art.py`.
 
 ## Upload order
 
@@ -90,12 +94,24 @@ in each folder, see the notes in each video's file.
 9. Juggernaut ([`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md)) - only after the v0.25.0 release
 10. Blueprint ([`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md)) - only after the v0.25.0 release
 11. Freeze Tag ([`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md)) - only after the v0.25.0 release
+12. Game modes trailer "Frontline Rising" ([`trailer-frontline/`](trailer-frontline/trailer-frontline.md))
 
 Juggernaut, Blueprint and Freeze Tag are new in v0.25.0: their texts say
 "available from v0.25.0", so upload them once v0.25.0 is released.
 
 The trailer goes first so the gameplay videos' cards and end screens
-can point to it. Spread the gameplay videos over a few days if you like
+can point to it.
+
+<!-- Why the new trailer is upload 12 and not 1 (2026-12-15): it was made
+     after the other eleven and shows all ten game modes, so it fits best
+     at the end, where its card can point to the three newest mode videos.
+     Being last does not stop it from being the channel trailer. -->
+
+**Channel trailer:** the game modes trailer "Frontline Rising"
+(upload 12) is the suggested channel trailer, the video YouTube plays
+to visitors who have not subscribed (Customisation > Layout > "Channel
+trailer"): it shows all ten game modes in 3:10. The music trailer
+(upload 1) stays the first upload and stays in the Trailers playlist. Spread the gameplay videos over a few days if you like
 (one per day keeps the channel active); the order stays the same.
 
 ## 1. Channel setup (once)
@@ -171,7 +187,7 @@ The first five videos use music from Pixabay under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/)
 (use in videos allowed, also on YouTube; no
 attribution required - we credit anyway). Trickjump, Last Man
-Standing, 1v1 Duel, Juggernaut, Blueprint and Freeze Tag use songs by wahke, the project owner, who holds
+Standing, 1v1 Duel, Juggernaut, Blueprint, Freeze Tag and the game modes trailer use songs by wahke, the project owner, who holds
 the rights (credited on the end card and in the description):
 
 | Video | Track | Pixabay page |
@@ -187,6 +203,7 @@ the rights (credited on the end card and in the description):
 | [Juggernaut](juggernaut-gameplay/juggernaut-gameplay.md) | "Iron Colossus" by wahke (own song) | - |
 | [Blueprint](blueprint-gameplay/blueprint-gameplay.md) | "Forge the Front" by wahke (own song) | - |
 | [Freeze Tag](freezetag-gameplay/freezetag-gameplay.md) | "Thaw the Line" by wahke (own song) | - |
+| [Game modes trailer](trailer-frontline/trailer-frontline.md) | "Frontline Rising" by wahke (own song) | - |
 
 Some Pixabay tracks are also registered with Content ID by third
 parties, so a **copyright claim** can appear in the "Checks" step or

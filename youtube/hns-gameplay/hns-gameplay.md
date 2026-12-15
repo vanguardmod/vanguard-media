@@ -68,7 +68,7 @@ VanguardMod, Hide n Seek, Hide and Seek, Wolfenstein Enemy Territory, Enemy Terr
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 2 of 11 (after the trailer) |
+| Upload order | 2 of 12 (after the trailer) |
 
 ## End screen and cards
 

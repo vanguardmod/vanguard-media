@@ -80,7 +80,7 @@ VanguardMod, 1v1 Duel, duel, 1v1, one on one, arena, queue, winner stays, Wolfen
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 8 of 11 (after Last Man Standing) |
+| Upload order | 8 of 12 (after Last Man Standing) |
 
 ## End screen and cards
 

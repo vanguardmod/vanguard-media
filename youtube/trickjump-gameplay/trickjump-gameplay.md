@@ -78,7 +78,7 @@ VanguardMod, Trickjump, trick jump, trickjumping, speedrun, timer, checkpoints, 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 6 of 11 (after One in the Chamber) |
+| Upload order | 6 of 12 (after One in the Chamber) |
 
 ## End screen and cards
 

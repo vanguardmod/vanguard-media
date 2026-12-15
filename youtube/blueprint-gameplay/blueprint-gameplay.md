@@ -80,7 +80,7 @@ VanguardMod, Blueprint, building, race, base building, objective, salvage, team 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 10 of 11 (after Juggernaut) |
+| Upload order | 10 of 12 (after Juggernaut) |
 | Publish | only after the v0.25.0 release (available from v0.25.0) |
 
 ## End screen and cards

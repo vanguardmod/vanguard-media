@@ -78,7 +78,7 @@ VanguardMod, Last Man Standing, LMS, battle royale, free for all, FFA, one life,
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 7 of 11 (after Trickjump) |
+| Upload order | 7 of 12 (after Trickjump) |
 
 ## End screen and cards
 

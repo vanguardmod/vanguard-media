@@ -75,7 +75,7 @@ VanguardMod, One in the Chamber, OITC, one bullet, free-for-all, pistol, knife, 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 5 of 11 (after Gun Game) |
+| Upload order | 5 of 12 (after Gun Game) |
 
 ## End screen and cards
 

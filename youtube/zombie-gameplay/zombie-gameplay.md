@@ -71,7 +71,7 @@ VanguardMod, Zombie mode, zombies, infection mode, Wolfenstein Enemy Territory, 
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 3 of 11 (after Hide 'n Seek) |
+| Upload order | 3 of 12 (after Hide 'n Seek) |
 
 ## End screen and cards
 

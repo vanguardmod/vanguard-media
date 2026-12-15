@@ -14,16 +14,7 @@
      the public v0.24.1 release, bots only. Music: "High Noon Arena"
      by wahke (own song, rights with him). -->
 
-| Field | Value |
-|---|---|
-| File | `videos/duel-gameplay.mp4` (1920x1080, 1:52.4, music only) |
-| Thumbnail | [`thumbnails/duel-gameplay.png`](../thumbnails/duel-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 8 of 11 (after Last Man Standing, before Juggernaut) |
+Everything for this upload is in this folder: the video [`duel-gameplay.mp4`](duel-gameplay.mp4) (English, 1080p) and the thumbnail [`duel-gameplay-thumbnail.png`](duel-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (77 characters)
 
@@ -31,7 +22,7 @@
 1v1 Duel in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 1v1 Duel is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. Two players fight, one on one, with the same weapons and full health; everybody else waits in the queue. The last one standing wins the round, the first to 5 round wins takes the duel, and the winner stays for the next challenger.
@@ -78,6 +69,19 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, 1v1 Duel, duel, 1v1, one on one, arena, queue, winner stays, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`duel-gameplay.mp4`](duel-gameplay.mp4) (1920x1080, 1:52.4, music only; the same file as `videos/duel-gameplay.mp4`) |
+| Thumbnail | [`duel-gameplay-thumbnail.png`](duel-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 8 of 11 (after Last Man Standing) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:47): "Subscribe"
@@ -85,9 +89,22 @@ VanguardMod, 1v1 Duel, duel, 1v1, one on one, arena, queue, winner stays, Wolfen
 - Card at 0:52 (the queue): link to the Last Man Standing video once it
   is public.
 
-## Thumbnail
+## Chapters
 
-`thumbnails/duel-gameplay.png`, 1280x720, in the look of
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro
+0:07 Face to face: the countdown
+0:29 Rounds, round banners and the round clock
+0:52 The queue
+1:19 The deciding kill, the winner stays
+1:31 Montage
+```
+
+## Thumbnail (how it was made)
+
+`duel-gameplay-thumbnail.png`, 1280x720, in the look of
 `tools/video/youtube_art.py` (the same look as the other thumbnails):
 the round line "1v1 Duel [BOT]Chimichanga 0 : 0 [BOT]Chan first to 5"
 and the queue line "next: [BOT]Missnrun" on goldrush, a muzzle flash in

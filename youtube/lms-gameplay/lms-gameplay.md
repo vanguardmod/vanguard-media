@@ -12,16 +12,7 @@
      Last Man Standing is a stable mode (since mod v0.21.0); the footage
      is from the public v0.24.1 release, bots only. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/lms-gameplay.mp4` (1920x1080, 2:19.8, music only) |
-| Thumbnail | [`thumbnails/lms-gameplay.png`](../thumbnails/lms-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 7 of 11 (after Trickjump, before 1v1 Duel) |
+Everything for this upload is in this folder: the video [`lms-gameplay.mp4`](lms-gameplay.mp4) (English, 1080p) and the thumbnail [`lms-gameplay-thumbnail.png`](lms-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (86 characters)
 
@@ -29,7 +20,7 @@
 Last Man Standing in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Last Man Standing is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy. One life per round, nobody respawns: every player fights for himself, and the last one on his feet wins the round. Wait too long and the hurry-up starts to drain everybody's health.
@@ -76,6 +67,19 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Last Man Standing, LMS, battle royale, free for all, FFA, one life, survival, elimination, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`lms-gameplay.mp4`](lms-gameplay.mp4) (1920x1080, 2:19.8, music only; the same file as `videos/lms-gameplay.mp4`) |
+| Thumbnail | [`lms-gameplay-thumbnail.png`](lms-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 7 of 11 (after Trickjump) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 2:12): "Subscribe"
@@ -83,9 +87,22 @@ VanguardMod, Last Man Standing, LMS, battle royale, free for all, FFA, one life,
 - Card at 1:37 (team variant): link to the Trickjump video (uploaded
   just before this one).
 
-## Thumbnail
+## Chapters
 
-`thumbnails/lms-gameplay.png`, 1280x720, made with
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro and the countdown
+0:17 Every man for himself
+0:57 Hurry up
+1:21 The last man standing
+1:37 Team variant and revives
+1:57 More lives, best of the map
+```
+
+## Thumbnail (how it was made)
+
+`lms-gameplay-thumbnail.png`, 1280x720, made with
 `tools/video/youtube_art.py` (the same look as the other thumbnails):
 the banner "[BOT]Newbie IS THE LAST MAN STANDING" under the oasis
 awning, "next round in 8" below it. The still is taken from the

@@ -21,7 +21,8 @@
 # SOFTWARE.
 """youtube_art - the YouTube thumbnails, channel banner and avatar.
 
-Makes everything in youtube/thumbnails/ and youtube/channel/ of this
+Makes the thumbnails youtube/<name>/<name>-thumbnail.png (one folder
+per video, see youtube/README.md) and youtube/channel/ of this
 repository from three inputs we own or may use:
 
 - the finished English gameplay videos in videos/ (one still per video,
@@ -79,7 +80,8 @@ DARK = (16, 16, 18)
 # bots charge across the square, a pistol in the foreground (bright,
 # sharp; no caption of the video there; 2.4 s into the second drop).
 THUMBS = {
-    'trailer': ('trailer-music.mp4', 37.0, 'VANGUARDMOD', 'THE ET: LEGACY MOD'),
+    # the key is the video's folder in youtube/ (= its file name in videos/)
+    'trailer-music': ('trailer-music.mp4', 37.0, 'VANGUARDMOD', 'THE ET: LEGACY MOD'),
     'hns-gameplay': ('hns-gameplay.mp4', 28.0, "HIDE ’N SEEK", 'NEW GAME MODE'),
     'zombie-gameplay': ('zombie-gameplay.mp4', 106.0, 'ZOMBIE', 'NEW GAME MODE'),
     'gungame-gameplay': ('gungame-gameplay.mp4', 116.4, 'GUN GAME', 'NEW GAME MODE'),
@@ -262,10 +264,12 @@ def main(argv):
     logo = os.path.join(a.vanguard, 'assets-source', 'branding', 'logo_master.png')
     font = os.path.join(a.vanguard, 'etmain', 'fonts', 'LiberationSans-Bold.ttf')
     yt = os.path.join(a.media, 'youtube')
-    os.makedirs(os.path.join(yt, 'thumbnails'), exist_ok=True)
     os.makedirs(os.path.join(yt, 'channel'), exist_ok=True)
     for name in THUMBS:
-        thumbnail(name, a.media, logo, font, os.path.join(yt, 'thumbnails', name + '.png'))
+        # one folder per video (owner request 2026-12-15): the thumbnail
+        # sits next to the video and its upload text
+        os.makedirs(os.path.join(yt, name), exist_ok=True)
+        thumbnail(name, a.media, logo, font, os.path.join(yt, name, name + '-thumbnail.png'))
     banner(a.media, logo, font, os.path.join(yt, 'channel', 'banner.png'))
     avatar(logo, os.path.join(yt, 'channel', 'avatar.png'))
 

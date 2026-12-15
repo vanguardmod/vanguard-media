@@ -14,17 +14,7 @@
      apart (1:31 to 1:41 is exactly 10). The thaw itself starts on bar 15
      (0:36), too close to 0:27 for a chapter of its own. -->
 
-| Field | Value |
-|---|---|
-| File | `videos/freezetag-gameplay.mp4` (1920x1080, 1:55.9, music only) |
-| Thumbnail | [`thumbnails/freezetag-gameplay.png`](../thumbnails/freezetag-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 11 of 11 (after Blueprint) |
-| Publish | only after the v0.25.0 release (available from v0.25.0) |
+Everything for this upload is in this folder: the video [`freezetag-gameplay.mp4`](freezetag-gameplay.mp4) (English, 1080p) and the thumbnail [`freezetag-gameplay-thumbnail.png`](freezetag-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (79 characters)
 
@@ -32,7 +22,7 @@
 Freeze Tag in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Freeze Tag is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy, available from v0.25.0. Axis against Allies in rounds: a kill does not send you to limbo - you freeze where you fall, and only your team mates can thaw you. Freeze the whole enemy team to win the round.
@@ -78,15 +68,43 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Freeze Tag, freezetag, freeze tag mode, team rounds, thaw, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, objective shooter, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`freezetag-gameplay.mp4`](freezetag-gameplay.mp4) (1920x1080, 1:55.9, music only; the same file as `videos/freezetag-gameplay.mp4`) |
+| Thumbnail | [`freezetag-gameplay-thumbnail.png`](freezetag-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 11 of 11 (after Blueprint) |
+| Publish | only after the v0.25.0 release (available from v0.25.0) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:48): "Subscribe"
   and "Playlist: Game modes" (or the trailer).
 - Card at 0:36 (thaw your mates): link to the Zombie video.
 
-## Thumbnail
+## Chapters
 
-`thumbnails/freezetag-gameplay.png`, 1280x720, made with
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro and the round countdown
+0:27 Frozen, not dead - thaw your mates
+0:41 Medics and team thaw
+0:58 The fight for the square
+1:16 Round won: the last Axis is frozen
+1:31 Sudden death: all frozen
+1:41 The frozen view
+```
+
+## Thumbnail (how it was made)
+
+`freezetag-gameplay-thumbnail.png`, 1280x720, made with
 `tools/video/youtube_art.py` (the same look as the other thumbnails):
 still of the frozen view, the player's own frozen body in the frost
 frame (only the mode's own HUD). It was taken at 1:34.0 of the first

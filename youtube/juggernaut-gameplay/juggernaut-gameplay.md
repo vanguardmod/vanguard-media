@@ -14,17 +14,7 @@
      part of that chapter).
      Music: "Iron Colossus" by wahke (own song, rights with him). -->
 
-| Field | Value |
-|---|---|
-| File | `videos/juggernaut-gameplay.mp4` (1920x1080, 1:43.0, music only) |
-| Thumbnail | [`thumbnails/juggernaut-gameplay.png`](../thumbnails/juggernaut-gameplay.png) |
-| Playlist | Game modes |
-| Category | Gaming |
-| Audience | No, it's not made for kids |
-| Language (video + title/description) | English |
-| Licence | Standard YouTube Licence |
-| Upload order | 9 of 11 (after 1v1 Duel) |
-| Publish | only after the v0.25.0 release (available from v0.25.0) |
+Everything for this upload is in this folder: the video [`juggernaut-gameplay.mp4`](juggernaut-gameplay.mp4) (English, 1080p) and the thumbnail [`juggernaut-gameplay-thumbnail.png`](juggernaut-gameplay-thumbnail.png). Copy each grey block below into YouTube Studio as it is.
 
 ## Title (79 characters)
 
@@ -32,7 +22,7 @@
 Juggernaut in Wolfenstein: Enemy Territory | VanguardMod game mode (ET: Legacy)
 ```
 
-## Description
+## Description (chapters included)
 
 ```
 Juggernaut is a game mode of VanguardMod, a mod for Wolfenstein: Enemy Territory built on ET: Legacy, available from v0.25.0. One player wears the crown: tougher, harder-hitting, faster, with a flamethrower. Everybody hunts him, and whoever kills the Juggernaut takes the crown. Survive to score - the first to 100 points wins the map.
@@ -78,15 +68,42 @@ VanguardMod is a community project, not affiliated with the owners of Wolfenstei
 VanguardMod, Juggernaut, flamethrower, free for all, FFA, king of the hill, boss, crown, Wolfenstein Enemy Territory, Enemy Territory, ET Legacy, ETLegacy, Wolfenstein, W:ET, ET mod, game mode, retro FPS, WW2 shooter, free FPS
 ```
 
+## Settings
+
+| Field | Value |
+|---|---|
+| File | [`juggernaut-gameplay.mp4`](juggernaut-gameplay.mp4) (1920x1080, 1:43.0, music only; the same file as `videos/juggernaut-gameplay.mp4`) |
+| Thumbnail | [`juggernaut-gameplay-thumbnail.png`](juggernaut-gameplay-thumbnail.png) (1280x720) |
+| Playlist | Game modes |
+| Category | Gaming |
+| Audience | No, it's not made for kids |
+| Language (video + title/description) | English |
+| Licence | Standard YouTube Licence |
+| Upload order | 9 of 11 (after 1v1 Duel) |
+| Publish | only after the v0.25.0 release (available from v0.25.0) |
+
 ## End screen and cards
 
 - End screen (last 5-20 s, over the end card from 1:36): "Subscribe"
   and "Playlist: Game modes".
 - Card at 0:17 (the killer inherits): link to the 1v1 Duel video.
 
-## Thumbnail
+## Chapters
 
-`thumbnails/juggernaut-gameplay.png`, 1280x720, in the look of
+Already in the description above (YouTube makes the chapters from its timestamps); here only to check them after the upload:
+
+```
+0:00 Intro
+0:07 The crown and the heavy weapon
+0:17 The killer inherits, everybody hunts him
+0:31 Surviving scores
+0:41 Bounty and montage
+1:19 First to 100
+```
+
+## Thumbnail (how it was made)
+
+`juggernaut-gameplay-thumbnail.png`, 1280x720, in the look of
 `tools/video/youtube_art.py` (the same look as the other thumbnails): the flamethrower stream of
 take b (vg-juggernaut render b at 148.2 s, banner "87 / 100"), big word
 "JUGGERNAUT", red bar "NEW IN v0.25.0".

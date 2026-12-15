@@ -79,7 +79,7 @@ VanguardMod, Freeze Tag, freezetag, freeze tag mode, team rounds, thaw, Wolfenst
 | Audience | No, it's not made for kids |
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
-| Upload order | 11 of 11 (after Blueprint) |
+| Upload order | 11 of 12 (after Blueprint) |
 | Publish | only after the v0.25.0 release (available from v0.25.0) |
 
 ## End screen and cards

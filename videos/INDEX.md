@@ -84,6 +84,44 @@ des Repos gelten nur für unser eigenes Bildmaterial, nicht für die Musik.
 `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser (auch auf dem
 Handy): <https://vanguardmod.github.io/vanguard-media/de/>.
 
+## Trailer Frontline Rising
+
+All ten game modes in one trailer, cut to the beat of "Frontline Rising"
+by wahke. No version number on screen (owner decision: the trailer
+should not age with the next release).
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `trailer-frontline.mp4` | Game modes trailer cut to the beat (140 BPM; every cut on a beat): title card ("a mod for ET: Legacy"), one shot per hit in the intro, the classic modes with captions (Gun Game, Hide 'n Seek, One in the Chamber, Zombie, Trickjump), then Last Man Standing, 1v1 Duel and a trip mine whose blast lands on the drop, then Freeze Tag (freeze, thaw), Juggernaut (the crown, the heavy weapon) and Blueprint (pliers, hauling parts home), a one-bar montage of all modes, the final chorus with every mode's win banner, end card with vanguardmod.com and the music credit. With HUD; bots only | 3:09.6 (the song's length), 69.8 MB, 1920x1080 | `trailer_music.py cut --cut v025 --destray`: the pieces are windows already used and checked in the gameplay videos above (each window's length is checked at cut time); the cut list and its beat file are not in `tools/video/` yet | music only |
+| `trailer-frontline-de.mp4` | the same with German captions and the German game HUD where the source videos have it (Last Man Standing, 1v1 Duel, Trickjump, One in the Chamber, Freeze Tag, Juggernaut, Blueprint, trip mine); the Gun Game, Zombie and Hide 'n Seek pieces show the English banners of their German source videos | 3:09.6, 69.8 MB, 1920x1080 | `trailer_music.py cut --cut v025 --lang de --destray` | music only |
+| `trailer-frontline-720p.mp4` | 720p copy of `trailer-frontline.mp4` for phones and the player site (the site plays it on every screen) | 3:09.6, 28.2 MB, 1280x720 | two passes at 1050 kbit/s + AAC 128 kbit/s, otherwise the recipe of the music trailer above | music only |
+| `trailer-frontline-de-720p.mp4` | 720p copy of `trailer-frontline-de.mp4` | 3:09.6, 28.2 MB, 1280x720 | as above | music only |
+
+Footage: the frame-checked takes of the gameplay videos in this folder
+(Juggernaut, Blueprint and Freeze Tag from v0.25.0 pre-release builds,
+Trickjump, Last Man Standing and 1v1 Duel from v0.24.1, the older modes
+and the trip mine from their published videos and clip), all bots,
+nothing staged. In the trip mine piece the recording player's name in
+the kill line is painted over (only the bot's name is left). Single
+stray demo frames are replaced at cut time (`--destray`). Checks, EN and
+DE: every frame (frame difference), a contact sheet of every piece, a
+sheet of the text areas once per second: no console, menus, cursor, chat
+caret, build or version tag, admin lines or debug text; only bot names
+and the modes' own lines.
+
+**Music:** "Frontline Rising" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – Frontline Rising"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Alle zehn Spielmodi in einem Trailer im Takt der Musik
+(EN/DE, 3:09.6, nur Bots): die Klassiker, Last Man Standing, 1v1 Duell,
+Stolperdraht-Mine und die neuesten Modi Freeze Tag, Juggernaut und
+Blueprint, zum Schluss der Sieg jedes Modus. Die deutsche Fassung hat
+deutsche Texte und, wo die Quellvideos es haben, das Spiel-HUD auf
+Deutsch. Musik: "Frontline Rising" von wahke (eigener Song des
+Projektinhabers). `-720p` = kleinere Kopie fürs Handy. Abspielen im
+Browser: <https://vanguardmod.github.io/vanguard-media/de/#trailer-frontline>.
+
 ## Hide 'n Seek gameplay video
 
 | File | Shows | Length / size | Recipe | Music |

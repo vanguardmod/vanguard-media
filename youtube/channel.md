@@ -15,6 +15,9 @@ VanguardMod
 `@vanguardmodet`. Handles are lowercase here on purpose, like the
 domain and the GitHub organisation.
 
+**Taken by us:** the channel exists with the first choice,
+<https://youtube.com/@vanguardmod> (2026-12-15).
+
 ## Short description
 
 Use it where only one line fits (handle page preview, social bios):

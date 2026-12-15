@@ -20,7 +20,7 @@ so the book stays buildable from one repo.
 | `console/` | Console output (banner, `vg_status`, …) |
 | `banners/` | Rotating server banners (v0.16.0) in every position (top, popup, centre, chat, console), English and German |
 | `config-builder/` | Config Builder GUI, English and German |
-| `website/` | vanguardmod.com: every public page, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
+| `website/` | vanguardmod.com: public pages, account pages, error pages and the three admin panels; desktop (1280 px), full-page and phone (390 px) shots, EN + DE |
 | `videos/` | Short feature clips (15–40 s MP4 with sound, poster PNG next to each): Gun Game, trip mine, Hide 'n Seek hider cam, menus, chat, plus the trailer, the music trailer, the game modes trailer and the Hide 'n Seek, Zombie, Gun Game and One in the Chamber gameplay videos; own `INDEX.md`, see "Videos" below |
 | `site/` | The video player pages published on GitHub Pages, <https://vanguardmod.github.io/vanguard-media/> (EN) and [`/de/`](https://vanguardmod.github.io/vanguard-media/de/) (DE): music trailer, the game modes trailer "Frontline Rising" and the Hide 'n Seek, Zombie, Gun Game, One in the Chamber, Trickjump, Last Man Standing, 1v1 Duel, Juggernaut, Blueprint and Freeze Tag gameplay videos (the last three are new in v0.25.0; the site plays their 720p copies; the 1080p files are download links into this repository), and the feature clips. Only the two HTML files live here; the workflow `.github/workflows/pages.yml` copies in at build time only the files of `videos/` that the pages reference (a Pages site may be at most 1 GB). No external requests, cookies or trackers |
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
@@ -144,6 +144,7 @@ assets; the guide only links to the official sources.
 | [vanguardmod/vanguard-egg](https://github.com/vanguardmod/vanguard-egg) | Pterodactyl egg and Docker image (`ghcr.io/vanguardmod/gameserver`) for VanguardMod game servers. MIT |
 | [vanguardmod/vanguard-media](https://github.com/vanguardmod/vanguard-media) | Screenshots and GIFs used by the manual, the website and these READMEs, the videos (trailer, gameplay videos and feature clips; player: <https://vanguardmod.github.io/vanguard-media/>), plus the asset guide and check scripts for model, texture and sound makers (this repository). All rights reserved (check scripts: MIT) |
 | [vanguardmod.com](https://vanguardmod.com) | Website. Downloads, online manual, public server list and the global ban list are being rolled out (the live site still shows "coming soon") |
+| [YouTube: @vanguardmod](https://youtube.com/@vanguardmod) | Official YouTube channel (English): trailers, gameplay videos of the game modes and feature clips. The same videos (EN + DE) are on the media repo's player page |
 
 ## Copyright
 

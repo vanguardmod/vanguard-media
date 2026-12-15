@@ -14,6 +14,12 @@ with chapters, tags, thumbnails and the channel art.
 **English only.** Only the English versions of the videos are uploaded;
 all texts here are English.
 
+<!-- Why the address is written here: the owner created the channel on
+     2026-12-15 with the first-choice handle, so the placeholder
+     <CHANNEL_URL> below is now known; READMEs, the org profile and the
+     website link to this address. -->
+**Channel:** <https://youtube.com/@vanguardmod> (handle `@vanguardmod`).
+
 ## Contents
 
 <!-- Why one folder per video (owner request 2026-12-15): the owner
@@ -146,7 +152,7 @@ trailer"): it shows all ten game modes in 3:10. The music trailer
       public, English).
 
 Channel address to send to the maintainer afterwards (step 4):
-`<CHANNEL_URL>` (e.g. `https://www.youtube.com/@vanguardmod`).
+`<CHANNEL_URL>`: done, the channel is <https://youtube.com/@vanguardmod>.
 
 ## 2. Upload checklist (per video)
 

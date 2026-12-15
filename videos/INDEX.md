@@ -390,6 +390,107 @@ Musik: "High Noon Arena" von wahke (eigener Song des Projektinhabers).
 `-720p` = kleinere Kopie fürs Handy. Abspielen im Browser:
 <https://vanguardmod.github.io/vanguard-media/de/#duel>.
 
+## Juggernaut gameplay video
+
+New in v0.25.0: the mode is available from v0.25.0; the video is here
+ahead of the release.
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `juggernaut-gameplay.mp4` | The Juggernaut mode cut to the beat (140.0 BPM; every cut on a bar): title card, the first crown ("THE CROWN"), the flamethrower ("HEAVY WEAPON"), flames through a door ("BUILT LIKE A TANK": 250 health, takes 70 % damage, deals 150 %, runs faster), the crown changing hands ("THE KILLER INHERITS"), a hunter's view ("EVERYBODY HUNTS HIM"), the points ("SURVIVE TO SCORE"), the banner with the Juggernaut, his weapon, his score and the leader ("WHO WEARS IT"), the bounty ("BOUNTY"), a montage, the run to the win score ("FIRST TO 100"), bots ("BOTS HUNT TOO"), end card with vanguardmod.com and the music credit. With HUD (the banner is the subject); oasis and goldrush, bots only | 1:43.0 (the song's length), 36.1 MB, 1920x1080 | `trailer_music.py cut --cut jug` (cut list `CUT_JUG`); footage: two bot takes (oasis and goldrush, free-for-all) as spectator demos, rendered frame-exact with the HUD (`render.py`). The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `juggernaut-gameplay-de.mp4` | the same with German cards and captions (DIE KRONE / SCHWERE WAFFE / GEBAUT WIE EIN PANZER / DER SIEGER ERBT / ALLE JAGEN IHN / ÜBERLEBEN ZÄHLT / WER SIE TRÄGT / KOPFGELD / WER ZUERST 100 HAT / AUCH BOTS JAGEN) and the German HUD from the same demos; every piece shows the same game moment as in the EN video | 1:43.0 (the song's length), 36.1 MB, 1920x1080 | `trailer_music.py cut --cut jug --lang de` | music only |
+| `juggernaut-gameplay-720p.mp4` | 720p copy of `juggernaut-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:43.0 (the song's length), 20.9 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `juggernaut-gameplay-de-720p.mp4` | 720p copy of `juggernaut-gameplay-de.mp4` | 1:43.0 (the song's length), 20.9 MB, 1280x720 | as above | music only |
+
+Footage: a v0.25.0 pre-release build of the mod, recorded on the video
+rig with Omni-bots and a spectator only: `vg_mode juggernaut` with the
+default settings (flamethrower, win score 100). Everything is the bots'
+own play, nothing staged. Checks, EN and DE: every frame (frame difference), a contact sheet of
+every piece, a sheet of the text areas once per second: no console,
+menus, cursor, chat caret, build or version tag, admin lines or debug
+text; only bot names and the mode's own lines.
+
+**Music:** "Iron Colossus" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – Iron Colossus"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus Juggernaut im Takt der Musik (EN/DE, 1:43.0,
+neu in v0.25.0, nur Bots): ein Spieler trägt die Krone, ist zäher,
+stärker und schneller und hat den Flammenwerfer; alle jagen ihn, wer ihn
+tötet, übernimmt die Krone, und wer zuerst 100 Punkte hat, gewinnt die
+Map. Die deutsche Fassung zeigt auch das Spiel-HUD auf Deutsch. Musik:
+"Iron Colossus" von wahke (eigener Song des Projektinhabers). `-720p` =
+kleinere Kopie fürs Handy. Abspielen im Browser:
+<https://vanguardmod.github.io/vanguard-media/de/#juggernaut>.
+
+## Blueprint gameplay video
+
+New in v0.25.0: the mode is available from v0.25.0; the video is here
+ahead of the release.
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `blueprint-gameplay.mp4` | The Blueprint mode cut to the beat (133.0 BPM; every cut on a bar): title card, a structure close up ("BUILD, DON'T DESTROY"), both teams running out at the start ("READY AT THE BASE"), the Foundry zone and flag ("THE FOUNDRY"), a salvage carrier ("HAUL IT HOME"), pliers and the Frame appearing ("PLIERS OUT"), "next: Walls" at a build site ("FIVE STAGES"), dropped salvage ("DOWN MEANS DROP"), a medic's revive ("EVERY CLASS HAS A JOB"), the HUD with both structures, the Foundry and the clock ("ALWAYS IN VIEW"), a montage, the power-on countdown ("POWER-ON"), "THE ALLIES WIN THE RACE" ("THE RACE IS WON") and "THE AXIS WIN THE RACE" ("FOUR MAPS READY"), end card with vanguardmod.com and the music credit. No sabotage happened in the recorded races, so none is shown. With HUD; oasis and railgun, bots only | 1:25.0 (the song's length), 29.2 MB, 1920x1080 | `trailer_music.py cut --cut bp` (cut list `CUT_BP`); footage: four bot takes (two races each on oasis and railgun) as spectator demos, rendered frame-exact with the HUD (`render.py`). The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `blueprint-gameplay-de.mp4` | the same with German cards and captions (BAUEN STATT ZERSTÖREN / BEREIT IN DER BASIS / DIE FOUNDRY / AB NACH HAUSE / ZANGE RAUS / FÜNF STUFEN / WER FÄLLT, VERLIERT IHN / JEDE KLASSE HAT EINEN JOB / IMMER IM BLICK / EINSCHALTEN / DAS RENNEN IST GEWONNEN / VIER MAPS BEREIT) and the German HUD from the same demos; every piece shows the same game moment as in the EN video | 1:25.0 (the song's length), 29.1 MB, 1920x1080 | `trailer_music.py cut --cut bp --lang de` | music only |
+| `blueprint-gameplay-720p.mp4` | 720p copy of `blueprint-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:25.0 (the song's length), 17.4 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `blueprint-gameplay-de-720p.mp4` | 720p copy of `blueprint-gameplay-de.mp4` | 1:25.0 (the song's length), 17.4 MB, 1280x720 | as above | music only |
+
+Footage: a v0.25.0 pre-release build of the mod, recorded on the video
+rig with Omni-bots and a spectator only: `vg_mode blueprint` with the
+shipped layouts of oasis and railgun. Everything is the bots' own play
+(they take the Foundry, haul and build by themselves), nothing staged.
+Checks, EN and DE: every frame (frame difference), a contact sheet of
+every piece, a sheet of the text areas once per second: no console,
+menus, cursor, chat caret, build or version tag, admin lines or debug
+text; only bot names and the mode's own lines.
+
+**Music:** "Forge the Front" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – Forge the Front"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus Blueprint im Takt der Musik (EN/DE, 1:25.0,
+neu in v0.25.0, nur Bots): bauen statt zerstören - zwei Teams bauen um
+die Wette dasselbe Bauwerk, erobern die Foundry für Schrott, tragen ihn
+heim, bauen fünf Stufen und überstehen den Einschalt-Countdown. Die
+deutsche Fassung zeigt auch das Spiel-HUD auf Deutsch. Musik: "Forge the
+Front" von wahke (eigener Song des Projektinhabers). `-720p` = kleinere
+Kopie fürs Handy. Abspielen im Browser:
+<https://vanguardmod.github.io/vanguard-media/de/#blueprint>.
+
+## Freeze Tag gameplay video
+
+New in v0.25.0: the mode is available from v0.25.0; the video is here
+ahead of the release.
+
+| File | Shows | Length / size | Recipe | Music |
+|---|---|---|---|---|
+| `freezetag-gameplay.mp4` | The Freeze Tag mode cut to the beat (100.0 BPM; every cut on a bar, some pieces slowed down): title card, the round countdown with the rule line ("TEAM ROUNDS"), first contact, a pistol duel and the victim frozen where he falls ("FROZEN, NOT DEAD"), a statue thawing ("THAW YOUR MATES"), a medic's syringe ("MEDIC SYRINGE"), two medics thawing together ("TEAM THAW"), frozen bodies after explosions and an air strike ("EXPLOSIVES TOO"), fights in the square, a round won when the last Axis is frozen, sudden death and the last Ally frozen ("ALL FROZEN"), the frozen view around the player's own body ("FROZEN VIEW"), end card with vanguardmod.com and the music credit; the song fades out over the end card. With HUD (the round line and the thaw bars are the subject); oasis, bots only | 1:55.9, 40.6 MB, 1920x1080 | `trailer_music.py cut --cut ft` (cut list `CUT_FT`); footage: one bot match (rounds 2 to 5) as a spectator demo, rendered frame-exact with the HUD (`render.py`), and one live take of the frozen view. The cut list, its beat file and the take scripts are not in `tools/video/` yet | music only |
+| `freezetag-gameplay-de.mp4` | the same with German cards and captions (TEAMRUNDEN / EINGEFROREN, NICHT TOT / TAUT EURE KAMERADEN AUF / SANITÄTER-SPRITZE / GEMEINSAM AUFTAUEN / AUCH EXPLOSIONEN / ALLE EINGEFROREN / IM EIS) and the German HUD from the same demo; every piece shows the same game moment as in the EN video | 1:55.9, 40.5 MB, 1920x1080 | `trailer_music.py cut --cut ft --lang de` | music only |
+| `freezetag-gameplay-720p.mp4` | 720p copy of `freezetag-gameplay.mp4` for phones and the player site (the site plays it on every screen) | 1:55.9, 23.5 MB, 1280x720 | two passes at 1450 kbit/s + AAC 160 kbit/s, otherwise the recipe of the Zombie video above | music only |
+| `freezetag-gameplay-de-720p.mp4` | 720p copy of `freezetag-gameplay-de.mp4` | 1:55.9, 23.4 MB, 1280x720 | as above | music only |
+
+Footage: a v0.25.0 pre-release build of the mod, recorded on the video
+rig with Omni-bots and a spectator only, map oasis, `vg_mode freezetag`
+with the default settings. Everything is the bots' own play, nothing
+staged; the frozen view is a live take on the same map.
+The DE renders run 0.3 s apart from the EN renders; the cut corrects
+that. Checks, EN and DE: every frame (frame difference), a contact sheet of
+every piece, a sheet of the text areas once per second: no console,
+menus, cursor, chat caret, build or version tag, admin lines or debug
+text; only bot names and the mode's own lines.
+
+**Music:** "Thaw the Line" by wahke, the project owner, who holds the
+rights; credited on the end card ("Music: wahke – Thaw the Line"). The
+song is in this video only, not as a separate file.
+
+**Deutsch:** Der Spielmodus Freeze Tag im Takt der Musik (EN/DE, 1:55.9,
+neu in v0.25.0, nur Bots): Teamrunden, wer fällt, friert ein, nur das
+eigene Team taut ihn wieder auf, Sanitäter-Spritze, Sudden Death und die
+Kamera um den eigenen eingefrorenen Körper. Die deutsche Fassung zeigt
+auch das Spiel-HUD auf Deutsch. Musik: "Thaw the Line" von wahke (eigener
+Song des Projektinhabers). `-720p` = kleinere Kopie fürs Handy. Abspielen
+im Browser: <https://vanguardmod.github.io/vanguard-media/de/#freezetag>.
+
 Not shown: the INTERNET tab of the browser (third-party servers). The
 browser shows the ET: Legacy master's MOTD line ("*** 2.86.2
 Released! ***") at the top; it is engine text, not ours.

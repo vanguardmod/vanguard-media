@@ -29,13 +29,17 @@ all texts here are English.
 | [`videos/trickjump-gameplay.md`](videos/trickjump-gameplay.md) | Trickjump (game mode since mod v0.21.0) |
 | [`videos/lms-gameplay.md`](videos/lms-gameplay.md) | Last Man Standing (game mode since mod v0.21.0) |
 | [`videos/duel-gameplay.md`](videos/duel-gameplay.md) | 1v1 Duel (game mode since mod v0.21.0) |
-| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png), [`duel-gameplay`](thumbnails/duel-gameplay.png) |
+| [`videos/juggernaut-gameplay.md`](videos/juggernaut-gameplay.md) | Juggernaut (new in v0.25.0; publish after the v0.25.0 release) |
+| [`videos/blueprint-gameplay.md`](videos/blueprint-gameplay.md) | Blueprint (new in v0.25.0; publish after the v0.25.0 release) |
+| [`videos/freezetag-gameplay.md`](videos/freezetag-gameplay.md) | Freeze Tag (new in v0.25.0; publish after the v0.25.0 release) |
+| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png), [`duel-gameplay`](thumbnails/duel-gameplay.png), [`juggernaut-gameplay`](thumbnails/juggernaut-gameplay.png), [`blueprint-gameplay`](thumbnails/blueprint-gameplay.png), [`freezetag-gameplay`](thumbnails/freezetag-gameplay.png) |
 
 The video files themselves are the English 1080p masters in
 [`../videos/`](../videos/INDEX.md): `trailer-music.mp4`,
 `hns-gameplay.mp4`, `zombie-gameplay.mp4`, `gungame-gameplay.mp4`,
 `oitc-gameplay.mp4`, `trickjump-gameplay.mp4`, `lms-gameplay.mp4`,
-`duel-gameplay.mp4` (never the `-de` or `-720p` copies).
+`duel-gameplay.mp4`, `juggernaut-gameplay.mp4`, `blueprint-gameplay.mp4`,
+`freezetag-gameplay.mp4` (never the `-de` or `-720p` copies).
 
 Thumbnails, banner and avatar are made by
 [`tools/video/youtube_art.py`](../tools/video/youtube_art.py) (MIT) from a
@@ -51,7 +55,11 @@ English renders, not from the finished videos, because a caption lies
 over the same shot in the video (Trickjump: the record run in third
 person, a frame the re-cut no longer uses; Last Man Standing: the round
 banner "[BOT]Newbie IS THE LAST MAN STANDING"; 1v1 Duel: the round line
-and the queue line on goldrush); the PNGs are ready-made in
+and the queue line on goldrush; Juggernaut: the flamethrower stream with
+the banner "87 / 100"; Blueprint: the powered-on structure with "THE
+ALLIES WIN THE RACE"; Freeze Tag: the frozen view, the player's own
+frozen body in the frost frame, from the live take - that frame is not
+in the cut video); the PNGs are ready-made in
 `thumbnails/`, see the notes in each video's file.
 
 ## Upload order
@@ -64,6 +72,12 @@ and the queue line on goldrush); the PNGs are ready-made in
 6. Trickjump (`trickjump-gameplay.mp4`)
 7. Last Man Standing (`lms-gameplay.mp4`)
 8. 1v1 Duel (`duel-gameplay.mp4`)
+9. Juggernaut (`juggernaut-gameplay.mp4`) - only after the v0.25.0 release
+10. Blueprint (`blueprint-gameplay.mp4`) - only after the v0.25.0 release
+11. Freeze Tag (`freezetag-gameplay.mp4`) - only after the v0.25.0 release
+
+Juggernaut, Blueprint and Freeze Tag are new in v0.25.0: their texts say
+"available from v0.25.0", so upload them once v0.25.0 is released.
 
 The trailer goes first so the gameplay videos' cards and end screens
 can point to it. Spread the gameplay videos over a few days if you like
@@ -141,7 +155,7 @@ The first five videos use music from Pixabay under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/)
 (use in videos allowed, also on YouTube; no
 attribution required - we credit anyway). Trickjump, Last Man
-Standing and 1v1 Duel use songs by wahke, the project owner, who holds
+Standing, 1v1 Duel, Juggernaut, Blueprint and Freeze Tag use songs by wahke, the project owner, who holds
 the rights (credited on the end card and in the description):
 
 | Video | Track | Pixabay page |
@@ -154,6 +168,9 @@ the rights (credited on the end card and in the description):
 | Trickjump | "Weightless" by wahke (own song) | - |
 | Last Man Standing | "Last Heartbeat" by wahke (own song) | - |
 | 1v1 Duel | "High Noon Arena" by wahke (own song) | - |
+| Juggernaut | "Iron Colossus" by wahke (own song) | - |
+| Blueprint | "Forge the Front" by wahke (own song) | - |
+| Freeze Tag | "Thaw the Line" by wahke (own song) | - |
 
 Some Pixabay tracks are also registered with Content ID by third
 parties, so a **copyright claim** can appear in the "Checks" step or

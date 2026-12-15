@@ -80,7 +80,7 @@ VanguardMod, Juggernaut, flamethrower, free for all, FFA, king of the hill, boss
 | Language (video + title/description) | English |
 | Licence | Standard YouTube Licence |
 | Upload order | 9 of 12 (after 1v1 Duel) |
-| Publish | only after the v0.25.0 release (available from v0.25.0) |
+| Publish | any time (owner decision 2026-12-15); the mode is new in v0.25.0 |
 
 ## End screen and cards
 

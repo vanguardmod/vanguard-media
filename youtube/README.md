@@ -91,9 +91,9 @@ number), not by `youtube_art.py`.
 6. Trickjump ([`trickjump-gameplay/`](trickjump-gameplay/trickjump-gameplay.md))
 7. Last Man Standing ([`lms-gameplay/`](lms-gameplay/lms-gameplay.md))
 8. 1v1 Duel ([`duel-gameplay/`](duel-gameplay/duel-gameplay.md))
-9. Juggernaut ([`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md)) - only after the v0.25.0 release
-10. Blueprint ([`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md)) - only after the v0.25.0 release
-11. Freeze Tag ([`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md)) - only after the v0.25.0 release
+9. Juggernaut ([`juggernaut-gameplay/`](juggernaut-gameplay/juggernaut-gameplay.md)) - new in v0.25.0; upload any time
+10. Blueprint ([`blueprint-gameplay/`](blueprint-gameplay/blueprint-gameplay.md)) - new in v0.25.0; upload any time
+11. Freeze Tag ([`freezetag-gameplay/`](freezetag-gameplay/freezetag-gameplay.md)) - new in v0.25.0; upload any time
 12. Game modes trailer "Frontline Rising" ([`trailer-frontline/`](trailer-frontline/trailer-frontline.md))
 
 Juggernaut, Blueprint and Freeze Tag are new in v0.25.0: their texts say

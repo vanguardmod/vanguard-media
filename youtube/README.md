@@ -28,13 +28,14 @@ all texts here are English.
 | [`videos/oitc-gameplay.md`](videos/oitc-gameplay.md) | One in the Chamber (built-in game mode since mod v0.22.0) |
 | [`videos/trickjump-gameplay.md`](videos/trickjump-gameplay.md) | Trickjump (game mode since mod v0.21.0) |
 | [`videos/lms-gameplay.md`](videos/lms-gameplay.md) | Last Man Standing (game mode since mod v0.21.0) |
-| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png) |
+| [`videos/duel-gameplay.md`](videos/duel-gameplay.md) | 1v1 Duel (game mode since mod v0.21.0) |
+| `thumbnails/<name>.png` | One thumbnail per video, 1280x720 PNG, under 2 MB: [`trailer`](thumbnails/trailer.png), [`hns-gameplay`](thumbnails/hns-gameplay.png), [`zombie-gameplay`](thumbnails/zombie-gameplay.png), [`gungame-gameplay`](thumbnails/gungame-gameplay.png), [`oitc-gameplay`](thumbnails/oitc-gameplay.png), [`trickjump-gameplay`](thumbnails/trickjump-gameplay.png), [`lms-gameplay`](thumbnails/lms-gameplay.png), [`duel-gameplay`](thumbnails/duel-gameplay.png) |
 
 The video files themselves are the English 1080p masters in
 [`../videos/`](../videos/INDEX.md): `trailer-music.mp4`,
 `hns-gameplay.mp4`, `zombie-gameplay.mp4`, `gungame-gameplay.mp4`,
-`oitc-gameplay.mp4`, `trickjump-gameplay.mp4`, `lms-gameplay.mp4` (never
-the `-de` or `-720p` copies).
+`oitc-gameplay.mp4`, `trickjump-gameplay.mp4`, `lms-gameplay.mp4`,
+`duel-gameplay.mp4` (never the `-de` or `-720p` copies).
 
 Thumbnails, banner and avatar are made by
 [`tools/video/youtube_art.py`](../tools/video/youtube_art.py) (MIT) from a
@@ -45,11 +46,12 @@ chat caret, DEVELOPMENT BUILD tag, debug lines, fireteam prompts or
 third-party server names; only bot names. The stills: trailer 0:37
 (flamethrower, no HUD), Hide 'n Seek 0:28 (no HUD), Zombie 1:46, Gun
 Game 1:56.4 (the round banner of a bot), One in the Chamber 1:10.5 (bots charge across the square, a pistol in the foreground).
-Trickjump and Last Man Standing take their stills from the English
-renders, not from the finished videos, because a caption lies over the
-same shot in the video (Trickjump: the record run in third person, a
-frame the re-cut no longer uses; Last Man Standing: the round banner
-"[BOT]Newbie IS THE LAST MAN STANDING"); the PNGs are ready-made in
+Trickjump, Last Man Standing and 1v1 Duel take their stills from the
+English renders, not from the finished videos, because a caption lies
+over the same shot in the video (Trickjump: the record run in third
+person, a frame the re-cut no longer uses; Last Man Standing: the round
+banner "[BOT]Newbie IS THE LAST MAN STANDING"; 1v1 Duel: the round line
+and the queue line on goldrush); the PNGs are ready-made in
 `thumbnails/`, see the notes in each video's file.
 
 ## Upload order
@@ -61,6 +63,7 @@ frame the re-cut no longer uses; Last Man Standing: the round banner
 5. One in the Chamber (`oitc-gameplay.mp4`)
 6. Trickjump (`trickjump-gameplay.mp4`)
 7. Last Man Standing (`lms-gameplay.mp4`)
+8. 1v1 Duel (`duel-gameplay.mp4`)
 
 The trailer goes first so the gameplay videos' cards and end screens
 can point to it. Spread the gameplay videos over a few days if you like
@@ -137,9 +140,9 @@ Open the video's file in [`videos/`](videos/) and copy field by field.
 The first five videos use music from Pixabay under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/)
 (use in videos allowed, also on YouTube; no
-attribution required - we credit anyway). Trickjump and Last Man
-Standing use songs by wahke, the project owner, who holds the rights
-(credited on the end card and in the description):
+attribution required - we credit anyway). Trickjump, Last Man
+Standing and 1v1 Duel use songs by wahke, the project owner, who holds
+the rights (credited on the end card and in the description):
 
 | Video | Track | Pixabay page |
 |---|---|---|
@@ -150,6 +153,7 @@ Standing use songs by wahke, the project owner, who holds the rights
 | One in the Chamber | "Phonk" by lnplusmusic | https://pixabay.com/music/trap-phonk-phonk-phonks-music-278934/ |
 | Trickjump | "Weightless" by wahke (own song) | - |
 | Last Man Standing | "Last Heartbeat" by wahke (own song) | - |
+| 1v1 Duel | "High Noon Arena" by wahke (own song) | - |
 
 Some Pixabay tracks are also registered with Content ID by third
 parties, so a **copyright claim** can appear in the "Checks" step or

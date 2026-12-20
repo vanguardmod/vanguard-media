@@ -26,6 +26,7 @@ so the book stays buildable from one repo.
 | `gifs/` | Short animated GIFs of all topics (Config Builder, website, …); topic = file-name prefix, own `INDEX.md` |
 | `youtube/` | YouTube upload package (English only): one folder per video, `youtube/<name>/` with the English 1080p video `<name>.mp4` (the same file as `videos/<name>.mp4`), the thumbnail `<name>-thumbnail.png` (1280x720) and the upload text `<name>.md` (paste-ready title, description with chapters, tags); channel banner and avatar, channel texts and the owner's upload checklist; own [`README.md`](youtube/README.md). Images made by `tools/video/youtube_art.py` |
 | `social/` | Vertical clips (9:16, 1080x1920, 20-30 s, music only) of the game modes for TikTok, Instagram Reels and YouTube Shorts: one folder per clip, `social/<clip>/`, with the video, a cover image, a poster and `<clip>.md` (paste-ready post texts for the three platforms and the posting settings); music by wahke (the project owner's own songs, rights with him); not on the Pages site; own [`README.md`](social/README.md) with the clip list and a posting order |
+| `forum/` | Images for forum posts (BBCode `[img]`, linked from GitHub): the logo (512 px, transparent), the banner (1200x630) and one picture per server of play.vanguardmod.com (720x406, JPEG); own [`README.md`](forum/README.md) |
 | `tools/` | Asset guide for model, texture and sound makers, plus our check scripts `md3check.py`, `tgacheck.py`, `wavcheck.py` (MIT); see below. `tools/video/`: the video pipeline that makes the clips in `videos/` (MIT) |
 
 ## Conventions
